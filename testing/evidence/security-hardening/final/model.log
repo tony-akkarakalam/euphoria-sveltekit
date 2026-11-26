@@ -1,0 +1,48 @@
+
+> euphoria-sveltekit@0.1.0 test:model
+> node --experimental-strip-types --test testing/game-model.mjs
+
+✔ PHP oracle parity for seed 908071 (2.5595ms)
+✔ PHP oracle parity for seed 1816142 (1.3464ms)
+✔ PHP oracle parity for seed 2724213 (0.3903ms)
+✔ PHP oracle parity for seed 3632284 (0.2966ms)
+✔ PHP oracle parity for seed 4540355 (1.0781ms)
+✔ PHP oracle parity for seed 5448426 (0.2451ms)
+✔ PHP oracle parity for seed 6356497 (0.1663ms)
+✔ PHP oracle parity for seed 7264568 (0.3449ms)
+✔ PHP oracle parity for seed 8172639 (0.1897ms)
+✔ PHP oracle parity for seed 9080710 (0.396ms)
+✔ PHP oracle parity for seed 9988781 (0.7625ms)
+✔ PHP oracle parity for seed 10896852 (0.7739ms)
+✔ PHP oracle parity for seed 11804923 (0.1429ms)
+✔ PHP oracle parity for seed 12712994 (0.6134ms)
+✔ PHP oracle parity for seed 13621065 (1.0081ms)
+✔ PHP oracle parity for seed 14529136 (0.1052ms)
+✔ PHP oracle parity for seed 15437207 (0.1697ms)
+✔ PHP oracle parity for seed 16345278 (0.075ms)
+✔ PHP oracle parity for seed 17253349 (0.0523ms)
+✔ PHP oracle parity for seed 18161420 (0.1276ms)
+✔ PHP oracle parity for seed 19069491 (0.1006ms)
+✔ PHP oracle parity for seed 19977562 (0.0924ms)
+✔ PHP oracle parity for seed 20885633 (0.1086ms)
+✔ PHP oracle parity for seed 21793704 (0.0907ms)
+✔ legacy JavaScript state for seed 1 at input tick 30 (0.3987ms)
+✔ legacy JavaScript state for seed 1 at input tick 90 (0.114ms)
+✔ legacy JavaScript state for seed 1 at input tick 210 (0.0618ms)
+✔ legacy JavaScript state for seed 1 at input tick 600 (0.0836ms)
+✔ legacy JavaScript state for seed 908071 at input tick 30 (0.0228ms)
+✔ legacy JavaScript state for seed 908071 at input tick 90 (0.0597ms)
+✔ legacy JavaScript state for seed 908071 at input tick 210 (0.0481ms)
+✔ legacy JavaScript state for seed 908071 at input tick 600 (0.0979ms)
+✔ movement acceleration, diagonals, deceleration, and boundaries (0.3267ms)
+✔ chain, shield, invulnerability, graze, collision, survival and waves (0.3437ms)
+✔ canonical run-length serialization and bounded input validation (0.1504ms)
+✔ 30 Hz replay agrees at 30, 60, 90, 120 and 144 Hz and after pause (1.4118ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 166.1503

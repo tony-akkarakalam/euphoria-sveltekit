@@ -1,0 +1,16 @@
+
+> euphoria-sveltekit@0.1.0 test:game
+> node testing/game-browser.mjs
+
+320x568 practice, controls, pause, restart, focus and geometry passed
+320x640 practice, controls, pause, restart, focus and geometry passed
+360x640 practice, controls, pause, restart, focus and geometry passed
+375x667 practice, controls, pause, restart, focus and geometry passed
+390x844 practice, controls, pause, restart, focus and geometry passed
+430x932 practice, controls, pause, restart, focus and geometry passed
+568x320 practice, controls, pause, restart, focus and geometry passed
+768x1024 practice, controls, pause, restart, focus and geometry passed
+1366x768 practice, controls, pause, restart, focus and geometry passed
+1440x900 practice, controls, pause, restart, focus and geometry passed
+1920x1080 practice, controls, pause, restart, focus and geometry passed
+Natural hull loss matches the stored reference result. Restart restores all three hull sections.

@@ -13,6 +13,8 @@ interface Contract {
     'submit-score': AcceptedRun;
 }
 
+class RelayDeliveryError extends Error {}
+
 export function setupAccount(root: HTMLElement, signal: AbortSignal) {
     const find = <T extends HTMLElement = HTMLElement>(name: string) => required<T>(root, `[data-${name}]`);
     const options = { signal };
@@ -37,12 +39,17 @@ export function setupAccount(root: HTMLElement, signal: AbortSignal) {
                 credentials: 'same-origin', cache: 'no-store', signal: controller.signal,
                 ...(body && { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
             });
-            if (!response.headers.get('content-type')?.includes('application/json')) throw new Error(failure);
-            const data = await response.json();
-            if (!response.ok) throw new Error(typeof data.error === 'string' ? data.error : failure);
+            const unreadable = () => response.ok || response.status >= 500 ? new RelayDeliveryError(failure) : new Error(failure);
+            if (!response.headers.get('content-type')?.includes('application/json')) throw unreadable();
+            const data = await response.json().catch(() => { throw unreadable(); });
+            if (!response.ok) {
+                const message = typeof data?.error === 'string' ? data.error : failure;
+                if (response.status >= 500) throw new RelayDeliveryError(message);
+                throw new Error(message);
+            }
             return data;
         } catch (error) {
-            if (controller.signal.aborted || error instanceof TypeError) throw new Error(failure);
+            if (controller.signal.aborted || error instanceof TypeError) throw new RelayDeliveryError(failure);
             throw error;
         } finally {
             clearTimeout(timer);
@@ -193,7 +200,10 @@ export function setupAccount(root: HTMLElement, signal: AbortSignal) {
         get player() { return player; },
         issueRun: () => request('start-run', {}),
         async submit(run: { token: string; moves: Segment[] }) {
-            const result = await request('submit-score', run);
+            const result = await request('submit-score', run).catch(error => {
+                if (!(error instanceof RelayDeliveryError) || signal.aborted) throw error;
+                return request('submit-score', run);
+            });
             await refresh();
             return result;
         }

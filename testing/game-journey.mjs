@@ -22,7 +22,10 @@ const mobile = await browser.newContext({viewport:{width:390,height:844}, hasTou
 async function capturePage(context) {
     const page = await context.newPage();
     page.on('pageerror', error=>errors.push(error.message));
-    page.on('console', message=>{ if (message.type()==='error' && !message.text().includes('409')) errors.push(message.text()); });
+    page.on('console', message=>{
+        const controlledDrop = message.location().url.endsWith('/submit-score') && message.text().includes('net::ERR_FAILED');
+        if (message.type()==='error' && !controlledDrop) errors.push(message.text());
+    });
     return page;
 }
 
@@ -58,10 +61,10 @@ try {
     assert.equal(await page.locator('[data-pilot]').textContent(),name);
 
     let rankedRequests = 0;
-    let submitted;
+    const submissions = [];
     page.on('request', request => {
         if (request.url().includes('/start-run')) rankedRequests++;
-        if (request.url().includes('/submit-score')) submitted = request.postDataJSON();
+        if (request.url().includes('/submit-score')) submissions.push(request.postDataJSON());
     });
     await page.locator('[data-start]').click();
     assert.equal(await page.locator('[data-flight-mode]').textContent(),'Practice transmission');
@@ -80,6 +83,14 @@ try {
     assert.equal(await second.locator('[data-pilot]').textContent(),name);
     assert(await second.locator('[data-credential]').isHidden());
 
+    let committed;
+    await page.route('**/api/last-signal/submit-score', async route => {
+        const response = await route.fetch();
+        if (committed) return route.fulfill({ response });
+        assert.equal(response.status(),200);
+        committed = await response.json();
+        await route.abort('failed');
+    });
     await page.locator('[data-ranked-start]').click();
     await page.locator('.signal-flight[open]').waitFor();
     assert.equal(await page.locator('[data-flight-mode]').textContent(),'Ranked transmission');
@@ -90,9 +101,12 @@ try {
     await page.getByText(/verified points/i).waitFor();
     await page.screenshot({path:evidence+'/verified-result.png'});
     assert.equal(rankedRequests,1);
+    assert.equal(submissions.length,2);
+    assert.deepEqual(submissions[1],submissions[0]);
     const response = await primary.request.post(new URL('api/last-signal/submit-score',app.url).href,
-        { data:submitted, headers:{Origin:new URL(app.url).origin} });
-    assert.equal(response.status(),409);
+        { data:submissions[0], headers:{Origin:new URL(app.url).origin} });
+    assert.equal(response.status(),200);
+    assert.deepEqual(await response.json(),committed);
     await page.locator('[data-exit]').click();
     await second.reload();
     await second.locator('.signal-ranking').waitFor();
@@ -103,5 +117,5 @@ try {
     await second.locator('[data-signout]').tap();
     await second.locator('[data-register]').waitFor();
     assert.deepEqual(errors,[]);
-    console.log('Chrome journey passed: teaser link, registration, private download, reload, practice, second-browser recovery, ranked play, duplicate rejection, board and sign-out.');
+    console.log('Chrome journey passed: teaser link, registration, private download, reload, practice, second-browser recovery, ranked play, lost-response retry, one board record and sign-out.');
 } finally { await browser.close(); await app.close(); }

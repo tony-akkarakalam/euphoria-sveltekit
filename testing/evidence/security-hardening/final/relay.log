@@ -1,0 +1,21 @@
+
+> euphoria-sveltekit@0.1.0 test:relay
+> node --experimental-strip-types --test testing/recovery-timing.mjs && node --experimental-strip-types testing/relay-identity.mjs && node --experimental-strip-types testing/relay-ranked.mjs
+
+✔ well-formed failures retain a scrypt work baseline (7960.0906ms)
+ℹ Failed verification samples in ms: {"unknown":[150,151,149,147],"native":[152,146,149,152],"bcrypt4":[151,175,151,148],"bcrypt10":[208,215,213,204],"bcrypt14":[887,895,878,901]}
+✔ legacy and native work share the same concurrency budget (473.5652ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8575.2121
+35 HTTP checks passed, plus stored hash, legacy rehash, rate, and active-session checks.
+HTTPS configuration sets a host-only Secure cookie on the protected relay response.
+Isolated database-config failure yields a generic 503 while both public pages remain available.
+72 ranked and board HTTP checks passed, plus independent score and atomic one-record assertions.
+Two production processes shared session lookup, ranked submission, board state and issuance quotas.
+Lost response, repeat receipt, immutable personal best, expiry, conflicts and sensitive-value exclusions passed.

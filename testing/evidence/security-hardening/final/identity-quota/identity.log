@@ -1,0 +1,4 @@
+35 HTTP checks passed, plus stored hash, legacy rehash, rate, and active-session checks.
+Recovery quota is enforced by pilot ID independently of the IP quota.
+HTTPS configuration sets a host-only Secure cookie on the protected relay response.
+Isolated database-config failure yields a generic 503 while both public pages remain available.

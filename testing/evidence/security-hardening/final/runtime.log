@@ -1,0 +1,5 @@
+
+> euphoria-sveltekit@0.1.0 test:runtime
+> node --experimental-strip-types testing/runtime.mjs
+
+Runtime /: TLS policy, pool configuration, offline pages, health probes, cache policy and public metadata passed.

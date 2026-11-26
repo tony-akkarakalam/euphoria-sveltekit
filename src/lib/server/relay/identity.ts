@@ -1,7 +1,7 @@
 import { createHash, randomBytes } from 'node:crypto';
 import type pg from 'pg';
 import { database, isUniqueViolation, RelayError, transaction } from './db.ts';
-import { hashRecovery, legacyRecoveryHash, pilotIdFormat, pilotNameFormat, secretFormat, trimLegacy, verifyRecovery } from './recovery.ts';
+import { hashRecovery, pilotIdFormat, pilotNameFormat, secretFormat, trimLegacy, verifyRecovery } from './recovery.ts';
 
 export const cookieName = 'euphoria_last_signal';
 export const sessionSeconds = 30 * 24 * 60 * 60;
@@ -53,8 +53,9 @@ export async function recover(idInput: unknown, credentialInput: unknown, old: s
     if (!pilotIdFormat.test(id) || !secretFormat.test(credential)) throw new RelayError(401, mismatch);
     const { rows: [pilot] } = await database().query<{ display_name: string; recovery_hash: string }>(
         'SELECT display_name, recovery_hash FROM players WHERE id = $1', [id]);
-    if (!await verifyRecovery(credential, pilot?.recovery_hash) || !pilot) throw new RelayError(401, mismatch);
-    const replacement = legacyRecoveryHash(pilot.recovery_hash) ? await hashRecovery(credential) : undefined;
+    const verification = await verifyRecovery(credential, pilot?.recovery_hash);
+    if (!verification || !pilot) throw new RelayError(401, mismatch);
+    const { replacement } = verification;
     return transaction(async client => {
         const { rowCount } = await client.query('SELECT 1 FROM players WHERE id = $1 FOR UPDATE', [id]);
         if (!rowCount) throw new RelayError(401, mismatch);

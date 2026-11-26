@@ -29,7 +29,8 @@ async function call(action, body, status, cookie, raw, legacy = false, target = 
     });
     const data = await response.json();
     const ms = Math.round((performance.now() - started) * 100) / 100;
-    if (status !== undefined) assert.equal(response.status, status, `${action}: ${data.error ?? ''}`);
+    if (status !== undefined) assert.equal(response.status, status, action);
+    if (!response.ok) assert(Object.keys(data).length === 1 && typeof data.error === 'string', 'Unexpected relay error fields');
     assert.equal(response.headers.get('cache-control'), 'no-store');
     (samples[action] ??= []).push({ status: response.status, ms });
     count++;
@@ -73,30 +74,93 @@ try {
     await call('submit-score', {...valid, moves:[[18000,0],[1,1]]}, 422, cookie);
     await call('submit-score', {...valid, token:signed(await seeded(id, 1800100))}, 410, cookie);
     await call('submit-score', {...valid, token:signed({...claims, run:randomBytes(16).toString('hex')})}, 410, cookie);
-    const elapsed = { ...valid, token:signed(await seeded(id, 500)), moves:[[1,0]] };
-    await call('submit-score', elapsed, 422, cookie);
-    await call('submit-score', elapsed, 409, cookie);
-    const terminal = { ...valid, token:signed(await seeded(id, 601000)), moves:[[18000,0]] };
+    const otherId = other.data.player.id;
+    const elapsed = { ...valid, token:signed(await seeded(otherId, 500)), moves:[[1,0]] };
+    await call('submit-score', elapsed, 422, other.cookie);
+    await call('submit-score', elapsed, 409, other.cookie);
+    const terminal = { ...valid, token:signed(await seeded(otherId, 601000)), moves:[[18000,0]] };
     assert.equal(replay(1, terminal.moves), null);
-    await call('submit-score', terminal, 422, cookie);
-    await call('submit-score', terminal, 409, cookie);
+    await call('submit-score', terminal, 422, other.cookie);
+    await call('submit-score', terminal, 409, other.cookie);
     await new Promise(resolve => setTimeout(resolve, Math.max(0, claims.issued + 3450 - Date.now())));
-    const concurrent = await Promise.all([app, peer].map(target => call('submit-score', valid, undefined, cookie, undefined, false, target)));
-    assert.deepEqual(concurrent.map(item => item.status).sort(), [200,409]);
-    assert.equal(concurrent.find(item => item.status === 200).data.score, replay(issued.seed, moves).score);
-    const persisted = await pool.query('SELECT count(*)::int AS count FROM flight_records WHERE run_id = $1', [claims.run]);
-    assert.equal(persisted.rows[0].count, 1);
+    const concurrent = await Promise.all([app, peer].map(target => call('submit-score', valid, 200, cookie, undefined, false, target)));
+    const [winner, retry] = concurrent.map(item => item.data);
+    assert.deepEqual(retry, winner);
+    assert.equal(winner.score, replay(issued.seed, moves).score);
+    assert.deepEqual(Object.keys(winner).sort(), ['date', 'personalBest', 'score', 'seconds']);
+    const recorded = await pool.query('SELECT count(*)::int AS count FROM flight_records WHERE run_id = $1', [claims.run]);
+    assert.equal(recorded.rows[0].count, 1);
+    const repeat = await call('submit-score', valid, 200, cookie, JSON.stringify(valid, null, 2), true, peer);
+    assert.deepEqual(repeat.data, winner);
+    await call('submit-score', {...valid, moves:[[100,1]]}, 409, cookie);
+    await call('submit-score', {...valid, token:issued.token.slice(0,-1) + (issued.token.endsWith('0') ? '1' : '0')}, 403, cookie);
+    await call('submit-score', valid, 403, other.cookie);
+    await call('submit-score', valid, 401);
     const { data: board } = await call('leaderboard', undefined, 200, cookie, undefined, false, peer);
     assert.equal(board.player.best.score, replay(issued.seed, moves).score);
     assert.equal(board.player.recent.length, 1);
     assert.equal(board.ranking.filter(entry => entry.you).length, 1);
-    const fast = { token:signed(await seeded(other.data.player.id, 500)), moves:[[100,0]] };
+
+    const crossOrigin = await fetch(new URL('api/last-signal/submit-score',app.url), { method:'POST', body:JSON.stringify(valid),
+        headers:{ Origin:'https://cross-origin.invalid', Cookie:cookie, 'Content-Type':'application/json' } });
+    assert.equal(crossOrigin.status,403);
+    assert.equal(crossOrigin.headers.get('cache-control'),'no-store');
+    assert.deepEqual(await crossOrigin.json(), {error:'Different origins cannot access the relay.'});
+
+    const lost = await seeded(otherId, 6000);
+    const original = { token: signed(lost), moves };
+    const endpoint = new URL('api/last-signal/submit-score', app.url);
+    const dropped = await fetch(endpoint, { method:'POST', body:JSON.stringify(original),
+        headers:{ Origin:endpoint.origin, Cookie:other.cookie, 'Content-Type':'application/json' } });
+    assert.equal(dropped.status,200);
+    await dropped.body.cancel();
+    const restored = await call('submit-score', original, 200, other.cookie, undefined, false, peer);
+    const loggedScore = replay(lost.seed, moves).score;
+    const { rows: [saved] } = await pool.query('SELECT achieved_ms FROM flight_records WHERE run_id = $1', [lost.run]);
+    assert.deepEqual(restored.data, { score:loggedScore, seconds:3,
+        date:new Date(Number(saved.achieved_ms)).toISOString().slice(0,10), personalBest:true });
+    const higher = { token:signed(await seeded(otherId, 12000)), moves:[[200,0]] };
+    const improved = await call('submit-score', higher, 200, other.cookie);
+    assert(improved.data.score > loggedScore && improved.data.personalBest);
+    assert.deepEqual((await call('submit-score', original, 200, other.cookie)).data, restored.data);
+    const lower = { token:signed(await seeded(otherId, 6000)), moves:[[90,0]] };
+    const lowerResult = await call('submit-score', lower, 200, other.cookie);
+    assert.equal(lowerResult.data.personalBest, false);
+    assert.deepEqual((await call('submit-score', lower, 200, other.cookie, undefined, false, peer)).data, lowerResult.data);
+    assert.equal((await pool.query('SELECT count(*)::int AS count FROM flight_records WHERE run_id = $1',[lost.run])).rows[0].count,1);
+
+    const expired = await seeded(id, 1801000);
+    const moveDigest = createHmac('sha256', key).update('euphoria:ranked-receipt:v1\0' + expired.run + '\0')
+        .update(JSON.stringify(moves)).digest('hex');
+    await pool.query(`UPDATE ranked_runs SET submitted_ms=$2, submission_digest=$3, submission_personal_best=false WHERE id=$1`,
+        [expired.run,expired.issued+4500,moveDigest]);
+    const result = replay(expired.seed, moves);
+    await pool.query(`INSERT INTO flight_records (pilot_id, run_id, score, ticks, energy, hull, wave, achieved_ms)
+        VALUES ($1,$2,$3,$4,$5,$6,$7,$8)`,[id,expired.run,result.score,result.ticks,result.energy,result.hull,result.wave,expired.issued+4500]);
+    await call('submit-score', {token:signed(expired),moves}, 410, cookie);
+    const historical = await seeded(id, 6000);
+    await pool.query(`UPDATE ranked_runs SET submitted_ms=$2 WHERE id=$1`, [historical.run,historical.issued+4500]);
+    await pool.query(`INSERT INTO flight_records (pilot_id, run_id, score, ticks, energy, hull, wave, achieved_ms)
+        VALUES ($1,$2,$3,$4,$5,$6,$7,$8)`,[id,historical.run,result.score,result.ticks,result.energy,result.hull,result.wave,historical.issued+4500]);
+    await call('submit-score', {token:signed(historical),moves}, 409, cookie);
+    await call('logout', {}, 200, cookie);
+    await call('submit-score', valid, 401, cookie, undefined, false, peer);
+
+    const fast = { token:signed(await seeded(otherId, 500)), moves:[[100,0]] };
     assert.match((await call('submit-score', fast, 422, other.cookie)).data.error, /Flight duration/);
     await call('submit-score', fast, 409, other.cookie);
     for (let i = 0; i < 10; i++) await call('start-run', {}, 200, other.cookie);
     await call('start-run', {}, 429, other.cookie, undefined, false, peer);
+    await call('submit-score', original, 200, other.cookie);
+    await call('submit-score', original, 200, other.cookie);
+    await call('submit-score', original, 429, other.cookie, undefined, false, peer);
     for (let i = 0; i < 20; i++) await call('leaderboard', undefined, 200);
+    for (const value of [key.toString('hex'),process.env.EUPHORIA_RATE_KEY,first.data.credential,cookie.split('=')[1],issued.token,original.token]) {
+        assert(![app.output,peer.output].some(output => output.includes(value)), 'Ranked logs contained a sensitive fixture value');
+        assert(![winner,restored.data,board].some(data => JSON.stringify(data).includes(value)), 'Ranked response contained a sensitive fixture value');
+    }
     await writeFile((process.env.EUPHORIA_AUDIT_EVIDENCE ?? 'testing/evidence/phase-2') + '/ranked-latency.json', JSON.stringify(samples,null,2)+'\n');
     console.log(`${count} ranked and board HTTP checks passed, plus independent score and atomic one-record assertions.`);
     console.log('Two production processes shared session lookup, ranked submission, board state and issuance quotas.');
+    console.log('Lost response, repeat receipt, immutable personal best, expiry, conflicts and sensitive-value exclusions passed.');
 } finally { await Promise.all([app.close(), peer?.close(), pool.end()]); }

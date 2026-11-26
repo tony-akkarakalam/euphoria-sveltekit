@@ -21,7 +21,7 @@
     "test:devices": "node testing/device-layout.mjs",
     "test:model": "node --experimental-strip-types --test testing/game-model.mjs",
     "test:game": "node testing/game-browser.mjs",
-    "test:relay": "node --experimental-strip-types testing/relay-identity.mjs && node --experimental-strip-types testing/relay-ranked.mjs",
+    "test:relay": "node --experimental-strip-types --test testing/recovery-timing.mjs && node --experimental-strip-types testing/relay-identity.mjs && node --experimental-strip-types testing/relay-ranked.mjs",
     "db:migrate": "node scripts/db-migrate.mjs",
     "db:import-legacy": "node --experimental-strip-types scripts/import-legacy.mjs"
   },

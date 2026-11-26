@@ -6,7 +6,7 @@ let latest: { ready: boolean; until: number } | undefined;
 
 async function probe() {
     try {
-        const { rowCount } = await database().query("SELECT 1 FROM relay_schema_migrations WHERE filename = '003_legacy.sql'");
+        const { rowCount } = await database().query("SELECT 1 FROM relay_schema_migrations WHERE filename = '004_ranked_receipts.sql'");
         return Boolean(rowCount);
     } catch {
         // A probe reports only availability, even when the driver has additional details.

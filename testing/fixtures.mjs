@@ -98,6 +98,7 @@ export async function serveBuild(base, environment = {}) {
     });
     return {
         url: new URL(base + '/', host).href,
+        get output() { return output; },
         async close() {
             child.kill();
             await closed;

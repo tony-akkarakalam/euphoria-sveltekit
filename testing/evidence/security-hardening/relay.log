@@ -1,0 +1,38 @@
+
+> euphoria-sveltekit@0.1.0 test:relay
+> node --experimental-strip-types --test testing/recovery-timing.mjs && node --experimental-strip-types testing/relay-identity.mjs && node --experimental-strip-types testing/relay-ranked.mjs
+
+✔ well-formed failures retain a scrypt work baseline (7872.651ms)
+ℹ Failed verification samples in ms: {"unknown":[156,149,147,151],"native":[151,148,150,153],"bcrypt4":[148,156,148,155],"bcrypt10":[210,205,200,205],"bcrypt14":[885,887,885,877]}
+✔ legacy and native work share the same concurrency budget (418.6121ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8423.6779
+35 HTTP checks passed, plus stored hash, legacy rehash, rate, and active-session checks.
+HTTPS configuration sets a host-only Secure cookie on the protected relay response.
+Isolated database-config failure yields a generic 503 while both public pages remain available.
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: submit-score: Too many requests. Try again later.
+
+429 !== 200
+
+    at call (file:///C:/Users/Tony/Downloads/EUPHORIA-FINAL/euphoria-sveltekit/testing/relay-ranked.mjs:32:38)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/Tony/Downloads/EUPHORIA-FINAL/euphoria-sveltekit/testing/relay-ranked.mjs:148:5 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 429,
+  expected: 200,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

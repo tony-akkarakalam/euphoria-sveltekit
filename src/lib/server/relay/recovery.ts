@@ -29,21 +29,29 @@ async function budget<T>(work: () => Promise<T>) {
     finally { active--; }
 }
 
-export function hashRecovery(credential: string) {
-    return budget(async () => {
-        const salt = randomBytes(16);
-        const key = await derive(credential, salt);
-        return `scrypt-v1$${salt.toString('hex')}$${key.toString('hex')}`;
-    });
+async function newHash(credential: string) {
+    const salt = randomBytes(16);
+    const key = await derive(credential, salt);
+    return `scrypt-v1$${salt.toString('hex')}$${key.toString('hex')}`;
 }
 
-export function verifyRecovery(credential: string, stored: string | undefined) {
+export function hashRecovery(credential: string) {
+    return budget(() => newHash(credential));
+}
+
+export function verifyRecovery(credential: string, stored: string | undefined): Promise<{ replacement?: string } | null> {
     return budget(async () => {
         if (stored && legacyRecoveryHash(stored)) {
-            return bcrypt.compare(credential, stored);
+            // Give legacy failures the same scrypt work as a missing or native record.
+            // Reuse the result for migration only after bcrypt proves the credential.
+            const [verified, replacement] = await Promise.allSettled([bcrypt.compare(credential, stored), newHash(credential)]);
+            if (replacement.status === 'rejected') throw replacement.reason;
+            return verified.status === 'fulfilled' && verified.value ? { replacement: replacement.value } : null;
         }
-        const match = nativeHash.exec(stored ?? '') ?? nativeHash.exec(dummyHash)!;
+        const native = nativeHash.exec(stored ?? '');
+        const match = native ?? nativeHash.exec(dummyHash)!;
         const candidate = await derive(credential, Buffer.from(match[1], 'hex'));
-        return timingSafeEqual(candidate, Buffer.from(match[2], 'hex')) && Boolean(stored && nativeHash.test(stored));
+        const matches = timingSafeEqual(candidate, Buffer.from(match[2], 'hex'));
+        return native && matches ? {} : null;
     });
 }
