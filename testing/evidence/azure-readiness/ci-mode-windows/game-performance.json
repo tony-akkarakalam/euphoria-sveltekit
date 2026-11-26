@@ -1,0 +1,156 @@
+{
+  "browser": "158.0.8127.37",
+  "sampleSeconds": 2.5,
+  "trials": [
+    {
+      "site": "svelte",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "cache": "cold",
+      "cpuThrottle": 1,
+      "latencyMs": 0,
+      "load": {
+        "paints": {
+          "first-paint": 220,
+          "first-contentful-paint": 220
+        },
+        "lcp": 220,
+        "shifts": 0,
+        "longTasks": [],
+        "interactionMs": [],
+        "readyMs": 206,
+        "requestCount": 23,
+        "transferBytes": 184625
+      },
+      "frames": {
+        "fps": 60,
+        "p50Ms": 16.7,
+        "p95Ms": 16.8,
+        "intervalsOver25Ms": 0,
+        "simulationTime": "0:02",
+        "scriptMs": 60,
+        "heapDeltaBytes": 884020,
+        "observedInteractionMs": [
+          64,
+          56,
+          56
+        ]
+      }
+    },
+    {
+      "site": "svelte",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "cache": "warm",
+      "cpuThrottle": 1,
+      "latencyMs": 0,
+      "load": {
+        "paints": {
+          "first-paint": 88,
+          "first-contentful-paint": 88
+        },
+        "lcp": 88,
+        "shifts": 0,
+        "longTasks": [],
+        "interactionMs": [],
+        "readyMs": 86,
+        "requestCount": 23,
+        "transferBytes": 184625
+      },
+      "frames": {
+        "fps": 60,
+        "p50Ms": 16.7,
+        "p95Ms": 16.9,
+        "intervalsOver25Ms": 0,
+        "simulationTime": "0:02",
+        "scriptMs": 40,
+        "heapDeltaBytes": 512492,
+        "observedInteractionMs": [
+          32,
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "site": "svelte",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "cache": "cold",
+      "cpuThrottle": 4,
+      "latencyMs": 150,
+      "load": {
+        "paints": {
+          "first-paint": 924,
+          "first-contentful-paint": 924
+        },
+        "lcp": 1408,
+        "shifts": 0.00038154677467287687,
+        "longTasks": [
+          142
+        ],
+        "interactionMs": [],
+        "readyMs": 1500,
+        "requestCount": 22,
+        "transferBytes": 175707
+      },
+      "frames": {
+        "fps": 59.2,
+        "p50Ms": 16.7,
+        "p95Ms": 16.8,
+        "intervalsOver25Ms": 1,
+        "simulationTime": "0:02",
+        "scriptMs": 110,
+        "heapDeltaBytes": 246036,
+        "observedInteractionMs": [
+          120,
+          120,
+          120
+        ]
+      }
+    },
+    {
+      "site": "svelte",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "cache": "warm",
+      "cpuThrottle": 4,
+      "latencyMs": 150,
+      "load": {
+        "paints": {
+          "first-paint": 916,
+          "first-contentful-paint": 916
+        },
+        "lcp": 1500,
+        "shifts": 0.00038063274603638436,
+        "longTasks": [],
+        "interactionMs": [],
+        "readyMs": 1556,
+        "requestCount": 22,
+        "transferBytes": 175707
+      },
+      "frames": {
+        "fps": 60,
+        "p50Ms": 16.7,
+        "p95Ms": 16.8,
+        "intervalsOver25Ms": 0,
+        "simulationTime": "0:02",
+        "scriptMs": 111,
+        "heapDeltaBytes": 41024,
+        "observedInteractionMs": [
+          72,
+          72,
+          72
+        ]
+      }
+    }
+  ]
+}

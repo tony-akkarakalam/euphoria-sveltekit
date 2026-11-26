@@ -1,0 +1,478 @@
+[
+  {
+    "seed": 1,
+    "tick": 30,
+    "state": {
+      "rng": 1,
+      "tick": 30,
+      "nextWave": 38,
+      "wave": 0,
+      "serial": 0,
+      "x": 148,
+      "y": 740,
+      "vx": -8,
+      "vy": 0,
+      "hull": 3,
+      "shieldUntil": 0,
+      "invulnerableUntil": 0,
+      "total": 0,
+      "energy": 0,
+      "combo": 1,
+      "lastEnergy": -180,
+      "objects": [],
+      "flash": "",
+      "flashUntil": 0
+    }
+  },
+  {
+    "seed": 1,
+    "tick": 90,
+    "state": {
+      "rng": 2078669041,
+      "tick": 90,
+      "nextWave": 126,
+      "wave": 1,
+      "serial": 3,
+      "x": 181,
+      "y": 740,
+      "vx": 8,
+      "vy": 0,
+      "hull": 3,
+      "shieldUntil": 0,
+      "invulnerableUntil": 0,
+      "total": 0,
+      "energy": 0,
+      "combo": 1,
+      "lastEnergy": -180,
+      "objects": [
+        {
+          "id": 1,
+          "kind": "rock",
+          "x": 556,
+          "y": 242,
+          "r": 23,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        },
+        {
+          "id": 2,
+          "kind": "rock",
+          "x": 458,
+          "y": 239,
+          "r": 27,
+          "dx": 0,
+          "dy": 6,
+          "grazed": false
+        },
+        {
+          "id": 3,
+          "kind": "energy",
+          "x": 654,
+          "y": 243,
+          "r": 16,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        }
+      ],
+      "flash": "",
+      "flashUntil": 0
+    }
+  },
+  {
+    "seed": 1,
+    "tick": 210,
+    "state": {
+      "rng": 1596680831,
+      "tick": 210,
+      "nextWave": 214,
+      "wave": 2,
+      "serial": 6,
+      "x": 181,
+      "y": 740,
+      "vx": 8,
+      "vy": 0,
+      "hull": 3,
+      "shieldUntil": 0,
+      "invulnerableUntil": 0,
+      "total": 0,
+      "energy": 0,
+      "combo": 1,
+      "lastEnergy": -180,
+      "objects": [
+        {
+          "id": 1,
+          "kind": "rock",
+          "x": 556,
+          "y": 842,
+          "r": 23,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        },
+        {
+          "id": 3,
+          "kind": "energy",
+          "x": 654,
+          "y": 843,
+          "r": 16,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        },
+        {
+          "id": 4,
+          "kind": "rock",
+          "x": 249,
+          "y": 558,
+          "r": 37,
+          "dx": 1,
+          "dy": 7,
+          "grazed": false
+        },
+        {
+          "id": 5,
+          "kind": "rock",
+          "x": 445,
+          "y": 540,
+          "r": 34,
+          "dx": 1,
+          "dy": 7,
+          "grazed": false
+        },
+        {
+          "id": 6,
+          "kind": "energy",
+          "x": 66,
+          "y": 403,
+          "r": 16,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        }
+      ],
+      "flash": "",
+      "flashUntil": 0
+    }
+  },
+  {
+    "seed": 1,
+    "tick": 600,
+    "state": {
+      "rng": 631416347,
+      "tick": 496,
+      "nextWave": 552,
+      "wave": 6,
+      "serial": 18,
+      "x": 397,
+      "y": 740,
+      "vx": -8,
+      "vy": 0,
+      "hull": 0,
+      "shieldUntil": 0,
+      "invulnerableUntil": 532,
+      "total": 30,
+      "energy": 0,
+      "combo": 1,
+      "lastEnergy": -180,
+      "objects": [
+        {
+          "id": 12,
+          "kind": "energy",
+          "x": 458,
+          "y": 953,
+          "r": 16,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        },
+        {
+          "id": 14,
+          "kind": "rock",
+          "x": 565,
+          "y": 489,
+          "r": 25,
+          "dx": 1,
+          "dy": 5,
+          "grazed": false
+        },
+        {
+          "id": 15,
+          "kind": "energy",
+          "x": 164,
+          "y": 513,
+          "r": 16,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        },
+        {
+          "id": 16,
+          "kind": "rock",
+          "x": 458,
+          "y": 107,
+          "r": 23,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        },
+        {
+          "id": 17,
+          "kind": "rock",
+          "x": 556,
+          "y": 129,
+          "r": 32,
+          "dx": 0,
+          "dy": 7,
+          "grazed": false
+        },
+        {
+          "id": 18,
+          "kind": "shield",
+          "x": 360,
+          "y": 108,
+          "r": 16,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        }
+      ],
+      "flash": "Transmission lost",
+      "flashUntil": 522
+    }
+  },
+  {
+    "seed": 908071,
+    "tick": 30,
+    "state": {
+      "rng": 908071,
+      "tick": 30,
+      "nextWave": 38,
+      "wave": 0,
+      "serial": 0,
+      "x": 148,
+      "y": 740,
+      "vx": -8,
+      "vy": 0,
+      "hull": 3,
+      "shieldUntil": 0,
+      "invulnerableUntil": 0,
+      "total": 0,
+      "energy": 0,
+      "combo": 1,
+      "lastEnergy": -180,
+      "objects": [],
+      "flash": "",
+      "flashUntil": 0
+    }
+  },
+  {
+    "seed": 908071,
+    "tick": 90,
+    "state": {
+      "rng": 1078559027,
+      "tick": 90,
+      "nextWave": 126,
+      "wave": 1,
+      "serial": 3,
+      "x": 181,
+      "y": 740,
+      "vx": 8,
+      "vy": 0,
+      "hull": 3,
+      "shieldUntil": 0,
+      "invulnerableUntil": 0,
+      "total": 0,
+      "energy": 0,
+      "combo": 1,
+      "lastEnergy": -180,
+      "objects": [
+        {
+          "id": 1,
+          "kind": "rock",
+          "x": 458,
+          "y": 346,
+          "r": 25,
+          "dx": 0,
+          "dy": 7,
+          "grazed": false
+        },
+        {
+          "id": 2,
+          "kind": "rock",
+          "x": 360,
+          "y": 289,
+          "r": 30,
+          "dx": 0,
+          "dy": 7,
+          "grazed": false
+        },
+        {
+          "id": 3,
+          "kind": "energy",
+          "x": 556,
+          "y": 243,
+          "r": 16,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        }
+      ],
+      "flash": "",
+      "flashUntil": 0
+    }
+  },
+  {
+    "seed": 908071,
+    "tick": 210,
+    "state": {
+      "rng": 204811187,
+      "tick": 210,
+      "nextWave": 214,
+      "wave": 2,
+      "serial": 6,
+      "x": 181,
+      "y": 740,
+      "vx": 8,
+      "vy": 0,
+      "hull": 3,
+      "shieldUntil": 0,
+      "invulnerableUntil": 0,
+      "total": 0,
+      "energy": 0,
+      "combo": 1,
+      "lastEnergy": -180,
+      "objects": [
+        {
+          "id": 3,
+          "kind": "energy",
+          "x": 556,
+          "y": 843,
+          "r": 16,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        },
+        {
+          "id": 4,
+          "kind": "rock",
+          "x": 739,
+          "y": 564,
+          "r": 31,
+          "dx": 1,
+          "dy": 7,
+          "grazed": false
+        },
+        {
+          "id": 5,
+          "kind": "rock",
+          "x": 79,
+          "y": 534,
+          "r": 40,
+          "dx": -1,
+          "dy": 7,
+          "grazed": false
+        },
+        {
+          "id": 6,
+          "kind": "energy",
+          "x": 556,
+          "y": 403,
+          "r": 16,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        }
+      ],
+      "flash": "",
+      "flashUntil": 0
+    }
+  },
+  {
+    "seed": 908071,
+    "tick": 600,
+    "state": {
+      "rng": 632594990,
+      "tick": 600,
+      "nextWave": 633,
+      "wave": 7,
+      "serial": 21,
+      "x": 420,
+      "y": 740,
+      "vx": 7,
+      "vy": 0,
+      "hull": 1,
+      "shieldUntil": 0,
+      "invulnerableUntil": 463,
+      "total": 330,
+      "energy": 2,
+      "combo": 2,
+      "lastEnergy": 537,
+      "objects": [
+        {
+          "id": 16,
+          "kind": "rock",
+          "x": 164,
+          "y": 875,
+          "r": 35,
+          "dx": 0,
+          "dy": 7,
+          "grazed": false
+        },
+        {
+          "id": 17,
+          "kind": "rock",
+          "x": 262,
+          "y": 606,
+          "r": 23,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        },
+        {
+          "id": 18,
+          "kind": "shield",
+          "x": 66,
+          "y": 628,
+          "r": 16,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        },
+        {
+          "id": 19,
+          "kind": "rock",
+          "x": 164,
+          "y": 262,
+          "r": 32,
+          "dx": 0,
+          "dy": 6,
+          "grazed": false
+        },
+        {
+          "id": 20,
+          "kind": "rock",
+          "x": 66,
+          "y": 265,
+          "r": 26,
+          "dx": 0,
+          "dy": 7,
+          "grazed": false
+        },
+        {
+          "id": 21,
+          "kind": "energy",
+          "x": 262,
+          "y": 223,
+          "r": 16,
+          "dx": 0,
+          "dy": 5,
+          "grazed": false
+        }
+      ],
+      "flash": "+200 energy recovery",
+      "flashUntil": 563
+    }
+  }
+]

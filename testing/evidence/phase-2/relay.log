@@ -1,0 +1,8 @@
+
+> euphoria-sveltekit@0.1.0 test:relay
+> node --experimental-strip-types testing/relay-identity.mjs && node --experimental-strip-types testing/relay-ranked.mjs
+
+33 HTTP checks passed, plus stored hash, legacy rehash, rate, and active-session checks.
+HTTPS configuration sets a host-only Secure cookie on the protected relay response.
+Isolated database-config failure yields a generic 503 while both public pages remain available.
+55 ranked and board HTTP checks passed, plus independent score and atomic one-record assertions.

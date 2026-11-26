@@ -1,0 +1,115 @@
+{
+  "comparisons": [
+    {
+      "capture": "gate-320x568.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-320x568.jpg",
+      "changed": 0.0004786531690140845,
+      "meanChannelError": 0.38843163145539905
+    },
+    {
+      "capture": "gate-320x640.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-320x640.jpg",
+      "changed": 0,
+      "meanChannelError": 0.04769368489583333
+    },
+    {
+      "capture": "gate-360x640.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-360x640.jpg",
+      "changed": 0,
+      "meanChannelError": 0.048835358796296295
+    },
+    {
+      "capture": "gate-375x667.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-375x667.jpg",
+      "changed": 0,
+      "meanChannelError": 0.04768948858903881
+    },
+    {
+      "capture": "gate-390x844.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-390x844.jpg",
+      "changed": 0,
+      "meanChannelError": 0.045611050350386845
+    },
+    {
+      "capture": "gate-430x932.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-430x932.jpg",
+      "changed": 0,
+      "meanChannelError": 0.04538127557640483
+    },
+    {
+      "capture": "gate-568x320.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-568x320.jpg",
+      "changed": 0,
+      "meanChannelError": 0.06212771420187793
+    },
+    {
+      "capture": "gate-768x1024.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-768x1024.jpg",
+      "changed": 0,
+      "meanChannelError": 0.0756564670138889
+    },
+    {
+      "capture": "gate-1366x768.jpg",
+      "changed": 0,
+      "meanChannelError": 0.0000012709451765088662
+    },
+    {
+      "capture": "landing-1366x768.jpg",
+      "changed": 0,
+      "meanChannelError": 0.0861827924190662
+    },
+    {
+      "capture": "gate-1440x900.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-1440x900.jpg",
+      "changed": 0,
+      "meanChannelError": 0.08375077160493827
+    },
+    {
+      "capture": "gate-1920x1080.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-1920x1080.jpg",
+      "changed": 0,
+      "meanChannelError": 0.08518470293209876
+    }
+  ],
+  "measurements": {}
+}

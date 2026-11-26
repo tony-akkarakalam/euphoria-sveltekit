@@ -1,0 +1,205 @@
+{
+  "svelte-delayed-boot": {
+    "before": {
+      "introExists": false,
+      "paints": []
+    },
+    "ready": {
+      "ms": 1596,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 0.54,
+        "complete": true,
+        "size": [
+          385.6,
+          67.3,
+          596,
+          596
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          -41,
+          188.5,
+          1447.9,
+          331.9
+        ]
+      },
+      "heading": [
+        215,
+        431,
+        936,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          1576
+        ],
+        [
+          "first-contentful-paint",
+          1576
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/_app/immutable/assets/0.DGgbYf5T.css",
+      "/_app/immutable/entry/start.DGl_mP7Q.js",
+      "/_app/immutable/chunks/Dz9TkEIF.js",
+      "/_app/immutable/chunks/p4sKvRxo.js",
+      "/_app/immutable/chunks/B7yVeLtI.js",
+      "/_app/immutable/entry/app.CmqzQJ0f.js",
+      "/_app/immutable/chunks/PPVm8Dsz.js",
+      "/_app/immutable/chunks/Ba3mtC1i.js",
+      "/_app/immutable/chunks/M4dl-yTx.js",
+      "/_app/immutable/chunks/BQS2jheY.js",
+      "/_app/immutable/nodes/0.AUocoNa8.js",
+      "/_app/immutable/nodes/2.DJB9wmaZ.js",
+      "/_app/immutable/chunks/CrHYiF5P.js",
+      "/_app/immutable/chunks/CZYzdMzn.js",
+      "/intro-boot.js",
+      "/assets/images/logo-main-reference.png",
+      "/assets/images/grain.png",
+      "/assets/images/logo-main-reference.png",
+      "/assets/images/background-1920.webp",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/anton/anton-latin-400-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/_app/immutable/nodes/1.CwksweXP.js",
+      "/_app/immutable/chunks/BYR5qvVq.js"
+    ]
+  },
+  "reference-delayed-boot": {
+    "before": {
+      "introExists": false,
+      "paints": []
+    },
+    "ready": {
+      "ms": 1510,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 0.54,
+        "complete": true,
+        "size": [
+          385.6,
+          67.3,
+          596,
+          596
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          -41,
+          188.5,
+          1447.9,
+          331.9
+        ]
+      },
+      "heading": [
+        215,
+        431,
+        936,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/assets/images/logo-main-reference.png",
+      "/js/boot.js",
+      "/css/style.css",
+      "/css/intro.css",
+      "/css/immersive.css",
+      "/css/phase-1.css",
+      "/css/phase-2.css",
+      "/css/phase-3.css",
+      "/css/phase-4.css",
+      "/css/cursor.css",
+      "/css/last-signal-entry.css",
+      "/js/cursor.js",
+      "/js/main.js",
+      "/css/last-signal-entry.css",
+      "/js/countdown.js",
+      "/js/intro-media.js",
+      "/js/landing.js",
+      "/js/reveal.js",
+      "/assets/images/grain.png",
+      "/assets/images/logo-main-reference.png",
+      "/assets/images/background-1920.webp",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/anton/anton-latin-400-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/js/countdown-config.js",
+      "/assets/vendor/gsap/index.js",
+      "/assets/vendor/gsap/gsap-core.js",
+      "/assets/vendor/gsap/CSSPlugin.js"
+    ]
+  }
+}

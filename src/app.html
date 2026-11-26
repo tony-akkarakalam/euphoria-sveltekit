@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" data-intro-key="euphoria-teaser.intro.complete">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#080C0A">
+    <script nonce="%sveltekit.nonce%">
+      (function () {
+          const root = document.documentElement;
+          const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+          if (/(?:^\?|&)intro-debug=1(?:&|$)/.test(location.search)) installDiagnostics(reducedMotion);
+          const debug = window.euphoriaIntroDebug;
+          if (reducedMotion) {
+              if (debug) debug.log('gate-bypassed', { reason: 'reduced-motion' });
+              return;
+          }
+
+          try {
+              if (sessionStorage.getItem(root.getAttribute('data-intro-key')) === '1') {
+                  if (debug) debug.log('gate-bypassed', { reason: 'session-complete' });
+                  return;
+              }
+          } catch (error) {
+              // Playback can still run when browser privacy settings disable storage.
+              if (debug) debug.log('session-storage-unavailable', { name: error.name });
+          }
+
+          // The visible gate and the five-second recovery belong to the first paint.
+          // Once recovery exposes the landing, Replay owns any later intro request.
+          root.setAttribute('data-intro-requested', '');
+          root.classList.add('intro-pending');
+          if (debug) debug.log('gate-requested');
+          window.setTimeout(function () {
+              if (!root.classList.contains('intro-pending')) return;
+              root.removeAttribute('data-intro-requested');
+              root.classList.remove('intro-pending');
+              if (debug) debug.log('main-module-pending-after-5s');
+          }, 5000);
+
+          function installDiagnostics(reducedMotion) {
+              const events = [];
+              const start = Date.now();
+              const features = {
+                  userAgent: navigator.userAgent,
+                  viewport: [window.innerWidth, window.innerHeight],
+                  touchPoints: navigator.maxTouchPoints,
+                  reducedMotion: reducedMotion,
+                  initiallyHidden: document.hidden,
+                  moduleSupport: 'noModule' in document.createElement('script'),
+                  nativeDialog: Boolean(window.HTMLDialogElement && window.HTMLDialogElement.prototype.showModal),
+                  webAnimations: typeof Element.prototype.animate === 'function',
+                  colorMix: Boolean(window.CSS && CSS.supports('color', 'color-mix(in srgb, black, white)')),
+                  imageMask: Boolean(window.CSS && (CSS.supports('mask-image', 'linear-gradient(black, transparent)')
+                      || CSS.supports('-webkit-mask-image', 'linear-gradient(black, transparent)')))
+              };
+              function log(event, details) {
+                  const entry = { ms: Date.now() - start, event: event, details: details };
+                  if (events.length === 80) events.shift();
+                  events.push(entry);
+                  console.info('[EUPHORIA intro]', entry);
+              }
+              window.euphoriaIntroDebug = {
+                  log: log,
+                  snapshot: function () { return { features: features, events: events.slice() }; }
+              };
+
+              function introAssetPath(url) {
+                  if (!url) return null;
+                  return url.split(/[?#]/)[0].match(/(?:_app\/immutable\/[\w./-]+\.(?:js|css)|assets\/(?:video\/[\w.-]+\.(?:mp4|webm|jpg)|images\/logo-main-reference\.png))$/);
+              }
+              window.addEventListener('error', function (event) {
+                  const target = event.target;
+                  const resource = introAssetPath(target && (target.src || target.href));
+                  const script = introAssetPath(event.filename);
+                  if (resource) log('asset-error', { path: resource[0] });
+                  if (script) log('script-error', { path: script[0], name: event.error && event.error.name, line: event.lineno });
+              }, true);
+          }
+      })();
+    </script>
+    %sveltekit.head%
+  </head>
+  <body>
+    <div id="euphoria-app">%sveltekit.body%</div>
+  </body>
+</html>

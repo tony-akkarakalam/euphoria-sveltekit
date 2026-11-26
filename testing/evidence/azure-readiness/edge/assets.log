@@ -1,0 +1,5 @@
+
+> euphoria-sveltekit@0.1.0 test:assets
+> node testing/asset-paths.mjs
+
+production /: 13 exact asset responses and both Chrome viewport flows passed.

@@ -1,0 +1,4442 @@
+{
+  "svelte-delayed-boot": {
+    "before": {
+      "introExists": true,
+      "paints": [
+        "first-paint",
+        "first-contentful-paint"
+      ]
+    },
+    "ready": {
+      "ms": 1367,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          385.6,
+          67.3,
+          596,
+          596
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          42.7,
+          188.5,
+          1280.6,
+          331.9
+        ]
+      },
+      "skip": [
+        57.4,
+        710.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          123,
+          0.000012796423643731416,
+          [
+            "intro__edition"
+          ]
+        ]
+      ],
+      "paint": [
+        [
+          "first-paint",
+          148
+        ],
+        [
+          "first-contentful-paint",
+          148
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/_app/immutable/entry/start.By0tDLyP.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      "/_app/immutable/chunks/B2z3bmL6.js",
+      "/_app/immutable/chunks/Db3SUZq6.js",
+      "/_app/immutable/chunks/D388VlRZ.js",
+      "/_app/immutable/chunks/BZeQIS3-.js",
+      "/_app/immutable/entry/app.BsLE-Mbu.js",
+      "/_app/immutable/nodes/0.BHiN6udr.js",
+      "/_app/immutable/nodes/2.DnmpITRm.js",
+      "/_app/immutable/chunks/D3pTH4fh.js",
+      "/_app/immutable/chunks/Dc_MpMF3.js",
+      "/_app/immutable/chunks/l-NR-Aay.js",
+      "/assets/images/logo-main-reference.png",
+      "/_app/immutable/assets/0.n6Ef8_ah.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-1920.webp",
+      "/_app/immutable/nodes/1.4LHxFjHf.js",
+      "/assets/images/favicon.png",
+      "/_app/immutable/chunks/DFXwMbYi.js"
+    ]
+  },
+  "svelte-refresh-navigation": {
+    "first": {
+      "ms": 195,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          120
+        ],
+        [
+          "first-contentful-paint",
+          120
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "skip-requested",
+        "handoff-ready",
+        "reveal-started",
+        "reveal-cue",
+        "skip-requested",
+        "landed"
+      ]
+    },
+    "refresh": {
+      "ms": 49,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [],
+      "trace": [
+        "gate-bypassed",
+        "main-ready"
+      ]
+    },
+    "hard": {
+      "ms": 82,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          64,
+          0.03633241224186824,
+          [
+            "landing__center"
+          ]
+        ],
+        [
+          81,
+          0.00010476182559034082,
+          [
+            "countdown__value",
+            "countdown__value",
+            "countdown__value",
+            "countdown__value"
+          ]
+        ]
+      ],
+      "paint": [],
+      "trace": [
+        "gate-bypassed",
+        "main-ready"
+      ]
+    },
+    "back": {
+      "ms": 65,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          38,
+          0.03633241224186824,
+          [
+            "landing__center"
+          ]
+        ],
+        [
+          64,
+          0.00010521338518340263,
+          [
+            "countdown__value",
+            "countdown__value",
+            "countdown__value",
+            "countdown__value"
+          ]
+        ]
+      ],
+      "paint": [],
+      "trace": [
+        "gate-bypassed",
+        "main-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/_app/immutable/entry/start.By0tDLyP.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      "/_app/immutable/chunks/B2z3bmL6.js",
+      "/_app/immutable/chunks/Db3SUZq6.js",
+      "/_app/immutable/chunks/D388VlRZ.js",
+      "/_app/immutable/chunks/BZeQIS3-.js",
+      "/_app/immutable/entry/app.BsLE-Mbu.js",
+      "/_app/immutable/nodes/0.BHiN6udr.js",
+      "/_app/immutable/nodes/2.DnmpITRm.js",
+      "/_app/immutable/chunks/D3pTH4fh.js",
+      "/_app/immutable/chunks/Dc_MpMF3.js",
+      "/_app/immutable/chunks/l-NR-Aay.js",
+      "/assets/images/logo-main-reference.png",
+      "/_app/immutable/assets/0.n6Ef8_ah.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-1920.webp",
+      "/_app/immutable/nodes/1.4LHxFjHf.js",
+      "/assets/images/favicon.png",
+      "/_app/immutable/chunks/DFXwMbYi.js",
+      "/",
+      "/_app/immutable/entry/start.By0tDLyP.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      "/_app/immutable/chunks/B2z3bmL6.js",
+      "/_app/immutable/chunks/Db3SUZq6.js",
+      "/_app/immutable/chunks/D388VlRZ.js",
+      "/_app/immutable/chunks/BZeQIS3-.js",
+      "/_app/immutable/entry/app.BsLE-Mbu.js",
+      "/_app/immutable/nodes/0.BHiN6udr.js",
+      "/_app/immutable/nodes/2.DnmpITRm.js",
+      "/_app/immutable/chunks/D3pTH4fh.js",
+      "/_app/immutable/chunks/Dc_MpMF3.js",
+      "/_app/immutable/chunks/l-NR-Aay.js",
+      "/assets/images/logo-main-reference.png",
+      "/_app/immutable/assets/0.n6Ef8_ah.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-1920.webp",
+      "/_app/immutable/nodes/1.4LHxFjHf.js",
+      "/assets/images/favicon.png",
+      "/",
+      "/_app/immutable/entry/start.By0tDLyP.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      "/_app/immutable/chunks/B2z3bmL6.js",
+      "/_app/immutable/chunks/Db3SUZq6.js",
+      "/_app/immutable/chunks/D388VlRZ.js",
+      "/_app/immutable/chunks/BZeQIS3-.js",
+      "/_app/immutable/entry/app.BsLE-Mbu.js",
+      "/_app/immutable/nodes/0.BHiN6udr.js",
+      "/_app/immutable/nodes/2.DnmpITRm.js",
+      "/_app/immutable/chunks/D3pTH4fh.js",
+      "/_app/immutable/chunks/Dc_MpMF3.js",
+      "/_app/immutable/chunks/l-NR-Aay.js",
+      "/assets/images/logo-main-reference.png",
+      "/_app/immutable/assets/0.n6Ef8_ah.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-1920.webp",
+      "/_app/immutable/nodes/1.4LHxFjHf.js",
+      "/assets/images/favicon.png",
+      "/",
+      "/_app/immutable/entry/start.By0tDLyP.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      "/_app/immutable/chunks/B2z3bmL6.js",
+      "/_app/immutable/chunks/Db3SUZq6.js",
+      "/_app/immutable/chunks/D388VlRZ.js",
+      "/_app/immutable/chunks/BZeQIS3-.js",
+      "/_app/immutable/entry/app.BsLE-Mbu.js",
+      "/_app/immutable/nodes/0.BHiN6udr.js",
+      "/_app/immutable/nodes/2.DnmpITRm.js",
+      "/_app/immutable/chunks/D3pTH4fh.js",
+      "/_app/immutable/chunks/Dc_MpMF3.js",
+      "/_app/immutable/chunks/l-NR-Aay.js",
+      "/assets/images/logo-main-reference.png",
+      "/_app/immutable/assets/0.n6Ef8_ah.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-1920.webp",
+      "/",
+      "/_app/immutable/nodes/1.4LHxFjHf.js",
+      "/_app/immutable/entry/start.By0tDLyP.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      "/_app/immutable/chunks/B2z3bmL6.js",
+      "/_app/immutable/chunks/Db3SUZq6.js",
+      "/_app/immutable/chunks/D388VlRZ.js",
+      "/_app/immutable/chunks/BZeQIS3-.js",
+      "/_app/immutable/entry/app.BsLE-Mbu.js",
+      "/_app/immutable/nodes/0.BHiN6udr.js",
+      "/_app/immutable/nodes/2.DnmpITRm.js",
+      "/_app/immutable/chunks/D3pTH4fh.js",
+      "/_app/immutable/chunks/Dc_MpMF3.js",
+      "/_app/immutable/chunks/l-NR-Aay.js",
+      "/assets/images/logo-main-reference.png",
+      "/_app/immutable/assets/0.n6Ef8_ah.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-1920.webp",
+      "/_app/immutable/nodes/1.4LHxFjHf.js",
+      "/assets/images/favicon.png"
+    ]
+  },
+  "svelte-hydration": {
+    "before": {
+      "ms": 1179,
+      "stage": null,
+      "handoff": null,
+      "pending": true,
+      "open": false,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          385.6,
+          67.3,
+          596,
+          596
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          42.7,
+          188.5,
+          1280.6,
+          331.9
+        ]
+      },
+      "skip": [
+        57.4,
+        710.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          120
+        ],
+        [
+          "first-contentful-paint",
+          120
+        ]
+      ],
+      "trace": [
+        "gate-requested"
+      ]
+    },
+    "onMount": {
+      "stage": "gate",
+      "open": true,
+      "logoOpacity": 1,
+      "landing": "hidden"
+    },
+    "after": {
+      "ms": 1331,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          385.6,
+          67.3,
+          596,
+          596
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          42.7,
+          188.5,
+          1280.6,
+          331.9
+        ]
+      },
+      "skip": [
+        57.4,
+        710.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          120
+        ],
+        [
+          "first-contentful-paint",
+          120
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/_app/immutable/entry/start.By0tDLyP.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      "/_app/immutable/chunks/B2z3bmL6.js",
+      "/_app/immutable/chunks/Db3SUZq6.js",
+      "/_app/immutable/chunks/D388VlRZ.js",
+      "/_app/immutable/chunks/BZeQIS3-.js",
+      "/_app/immutable/entry/app.BsLE-Mbu.js",
+      "/_app/immutable/nodes/0.BHiN6udr.js",
+      "/_app/immutable/nodes/2.DnmpITRm.js",
+      "/_app/immutable/chunks/D3pTH4fh.js",
+      "/_app/immutable/chunks/Dc_MpMF3.js",
+      "/_app/immutable/chunks/l-NR-Aay.js",
+      "/assets/images/logo-main-reference.png",
+      "/_app/immutable/assets/0.n6Ef8_ah.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-1920.webp",
+      "/_app/immutable/nodes/1.4LHxFjHf.js",
+      "/assets/images/favicon.png",
+      "/_app/immutable/chunks/DFXwMbYi.js"
+    ]
+  },
+  "svelte-guard": {
+    "before": {
+      "ms": 5040,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        70.9,
+        456,
+        248.2,
+        67.1
+      ],
+      "countdown": [
+        70.9,
+        603.4,
+        248.2,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          116
+        ],
+        [
+          "first-contentful-paint",
+          116
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-module-pending-after-5s"
+      ]
+    },
+    "onMount": {
+      "stage": null,
+      "open": false,
+      "logoOpacity": 1,
+      "landing": "visible"
+    },
+    "after": {
+      "ms": 5189,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          5143,
+          0.0009049815838852193,
+          [
+            "countdown"
+          ]
+        ]
+      ],
+      "paint": [
+        [
+          "first-paint",
+          116
+        ],
+        [
+          "first-contentful-paint",
+          116
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-module-pending-after-5s",
+        "main-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/_app/immutable/entry/start.By0tDLyP.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      "/_app/immutable/chunks/B2z3bmL6.js",
+      "/_app/immutable/chunks/Db3SUZq6.js",
+      "/_app/immutable/chunks/D388VlRZ.js",
+      "/_app/immutable/chunks/BZeQIS3-.js",
+      "/_app/immutable/entry/app.BsLE-Mbu.js",
+      "/_app/immutable/nodes/0.BHiN6udr.js",
+      "/_app/immutable/nodes/2.DnmpITRm.js",
+      "/_app/immutable/chunks/D3pTH4fh.js",
+      "/_app/immutable/chunks/Dc_MpMF3.js",
+      "/_app/immutable/chunks/l-NR-Aay.js",
+      "/assets/images/logo-main-reference.png",
+      "/_app/immutable/assets/0.n6Ef8_ah.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-960.webp",
+      "/_app/immutable/nodes/1.4LHxFjHf.js",
+      "/assets/images/favicon.png"
+    ]
+  },
+  "svelte-slow-network": {
+    "ready": {
+      "ms": 1919,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 0.946553,
+        "complete": false,
+        "size": [
+          6.8,
+          212.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          355.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          1627,
+          0.00004008839965467175,
+          [
+            "intro__edition"
+          ]
+        ]
+      ],
+      "paint": [
+        [
+          "first-paint",
+          1624
+        ],
+        [
+          "first-contentful-paint",
+          1624
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened"
+      ]
+    },
+    "decoded": {
+      "ms": 5513,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          6.8,
+          212.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          355.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          1627,
+          0.00004008839965467175,
+          [
+            "intro__edition"
+          ]
+        ]
+      ],
+      "paint": [
+        [
+          "first-paint",
+          1624
+        ],
+        [
+          "first-contentful-paint",
+          1624
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/_app/immutable/entry/start.By0tDLyP.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      "/_app/immutable/chunks/B2z3bmL6.js",
+      "/_app/immutable/chunks/Db3SUZq6.js",
+      "/_app/immutable/chunks/D388VlRZ.js",
+      "/_app/immutable/chunks/BZeQIS3-.js",
+      "/_app/immutable/entry/app.BsLE-Mbu.js",
+      "/_app/immutable/nodes/0.BHiN6udr.js",
+      "/_app/immutable/nodes/2.DnmpITRm.js",
+      "/_app/immutable/chunks/D3pTH4fh.js",
+      "/_app/immutable/chunks/Dc_MpMF3.js",
+      "/_app/immutable/chunks/l-NR-Aay.js",
+      "/assets/images/logo-main-reference.png",
+      "/_app/immutable/assets/0.n6Ef8_ah.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-960.webp",
+      "/_app/immutable/nodes/1.4LHxFjHf.js",
+      "/_app/immutable/chunks/DFXwMbYi.js",
+      "/assets/images/favicon.png"
+    ]
+  },
+  "svelte-delayed-font": {
+    "before": {
+      "ms": 1096,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          385.6,
+          67.3,
+          596,
+          596
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          42.7,
+          188.5,
+          1280.6,
+          331.9
+        ]
+      },
+      "skip": [
+        57.4,
+        710.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          132
+        ],
+        [
+          "first-contentful-paint",
+          132
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready"
+      ]
+    },
+    "after": {
+      "ms": 1152,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          385.6,
+          67.3,
+          596,
+          596
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          42.7,
+          188.5,
+          1280.6,
+          331.9
+        ]
+      },
+      "skip": [
+        57.4,
+        710.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          132
+        ],
+        [
+          "first-contentful-paint",
+          132
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/_app/immutable/entry/start.By0tDLyP.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      "/_app/immutable/chunks/B2z3bmL6.js",
+      "/_app/immutable/chunks/Db3SUZq6.js",
+      "/_app/immutable/chunks/D388VlRZ.js",
+      "/_app/immutable/chunks/BZeQIS3-.js",
+      "/_app/immutable/entry/app.BsLE-Mbu.js",
+      "/_app/immutable/nodes/0.BHiN6udr.js",
+      "/_app/immutable/nodes/2.DnmpITRm.js",
+      "/_app/immutable/chunks/D3pTH4fh.js",
+      "/_app/immutable/chunks/Dc_MpMF3.js",
+      "/_app/immutable/chunks/l-NR-Aay.js",
+      "/assets/images/logo-main-reference.png",
+      "/_app/immutable/assets/0.n6Ef8_ah.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-1920.webp",
+      "/_app/immutable/nodes/1.4LHxFjHf.js",
+      "/assets/images/favicon.png",
+      "/_app/immutable/chunks/DFXwMbYi.js"
+    ]
+  },
+  "svelte-delayed-landing-font": {
+    "before": {
+      "ms": 132,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          88
+        ],
+        [
+          "first-contentful-paint",
+          88
+        ]
+      ],
+      "trace": [
+        "gate-bypassed",
+        "main-ready"
+      ]
+    },
+    "after": {
+      "ms": 173,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          88
+        ],
+        [
+          "first-contentful-paint",
+          88
+        ]
+      ],
+      "trace": [
+        "gate-bypassed",
+        "main-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/_app/immutable/entry/start.By0tDLyP.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      "/_app/immutable/chunks/B2z3bmL6.js",
+      "/_app/immutable/chunks/Db3SUZq6.js",
+      "/_app/immutable/chunks/D388VlRZ.js",
+      "/_app/immutable/chunks/BZeQIS3-.js",
+      "/_app/immutable/entry/app.BsLE-Mbu.js",
+      "/_app/immutable/nodes/0.BHiN6udr.js",
+      "/_app/immutable/nodes/2.DnmpITRm.js",
+      "/_app/immutable/chunks/D3pTH4fh.js",
+      "/_app/immutable/chunks/Dc_MpMF3.js",
+      "/_app/immutable/chunks/l-NR-Aay.js",
+      "/assets/images/logo-main-reference.png",
+      "/_app/immutable/assets/0.n6Ef8_ah.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-960.webp",
+      "/_app/immutable/nodes/1.4LHxFjHf.js",
+      "/assets/images/favicon.png"
+    ]
+  },
+  "svelte-delayed-film": {
+    "pending": {
+      "ms": 1217,
+      "stage": "video",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          6.8,
+          205.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          348.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          238.7,
+          390,
+          366.6
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          112
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "film-requested"
+      ]
+    },
+    "posterArrival": {
+      "ms": 1286,
+      "stage": "video",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          6.8,
+          205.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          348.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          238.7,
+          390,
+          366.6
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          112
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "film-requested"
+      ]
+    },
+    "started": {
+      "ms": 1415,
+      "stage": "video",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          6.8,
+          205.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          348.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 1,
+        "mediaOpacity": 1,
+        "fallback": 0.942313,
+        "frame": 4,
+        "time": 0.0469,
+        "videoSize": [
+          0,
+          238.7,
+          390,
+          366.6
+        ],
+        "ambient": true
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          112
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "film-requested",
+        "video-playing"
+      ]
+    },
+    "playing": {
+      "ms": 1579,
+      "stage": "video",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          6.8,
+          205.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          348.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 1,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 4,
+        "time": 0.2117,
+        "videoSize": [
+          0,
+          238.7,
+          390,
+          366.6
+        ],
+        "ambient": true
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          112
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "film-requested",
+        "video-playing"
+      ]
+    },
+    "handoff": {
+      "ms": 1641,
+      "stage": "reveal",
+      "handoff": "held-frame",
+      "pending": false,
+      "open": true,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          6.8,
+          205.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          348.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        82.3,
+        465,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        610.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 1,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 4,
+        "time": 0.2611,
+        "videoSize": [
+          0,
+          238.7,
+          390,
+          366.6
+        ],
+        "ambient": true
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          112
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "film-requested",
+        "video-playing",
+        "skip-requested",
+        "handoff-ready",
+        "reveal-started"
+      ]
+    },
+    "landed": {
+      "ms": 1662,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          112
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "film-requested",
+        "video-playing",
+        "skip-requested",
+        "handoff-ready",
+        "reveal-started",
+        "reveal-cue",
+        "skip-requested",
+        "landed"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/_app/immutable/entry/start.By0tDLyP.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      "/_app/immutable/chunks/B2z3bmL6.js",
+      "/_app/immutable/chunks/Db3SUZq6.js",
+      "/_app/immutable/chunks/D388VlRZ.js",
+      "/_app/immutable/chunks/BZeQIS3-.js",
+      "/_app/immutable/entry/app.BsLE-Mbu.js",
+      "/_app/immutable/nodes/0.BHiN6udr.js",
+      "/_app/immutable/nodes/2.DnmpITRm.js",
+      "/_app/immutable/chunks/D3pTH4fh.js",
+      "/_app/immutable/chunks/Dc_MpMF3.js",
+      "/_app/immutable/chunks/l-NR-Aay.js",
+      "/assets/images/logo-main-reference.png",
+      "/_app/immutable/assets/0.n6Ef8_ah.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-960.webp",
+      "/_app/immutable/nodes/1.4LHxFjHf.js",
+      "/assets/images/favicon.png",
+      "/_app/immutable/chunks/DFXwMbYi.js",
+      "/assets/video/poster.jpg",
+      "/assets/video/intro-mobile.mp4"
+    ]
+  },
+  "svelte-late-poster-raf-fallback": {
+    "ready": {
+      "ms": 361,
+      "stage": "video",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          6.8,
+          212.6,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          355.2,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 1,
+        "mediaOpacity": 0.0894969,
+        "fallback": 0,
+        "frame": 4,
+        "time": 0.0772,
+        "videoSize": [
+          0,
+          238.7,
+          390,
+          366.6
+        ],
+        "ambient": true
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          144
+        ],
+        [
+          "first-contentful-paint",
+          144
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "film-requested",
+        "video-playing"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/_app/immutable/entry/start.By0tDLyP.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      "/_app/immutable/chunks/B2z3bmL6.js",
+      "/_app/immutable/chunks/Db3SUZq6.js",
+      "/_app/immutable/chunks/D388VlRZ.js",
+      "/_app/immutable/chunks/BZeQIS3-.js",
+      "/_app/immutable/entry/app.BsLE-Mbu.js",
+      "/_app/immutable/nodes/0.BHiN6udr.js",
+      "/_app/immutable/nodes/2.DnmpITRm.js",
+      "/_app/immutable/chunks/D3pTH4fh.js",
+      "/_app/immutable/chunks/Dc_MpMF3.js",
+      "/_app/immutable/chunks/l-NR-Aay.js",
+      "/assets/images/logo-main-reference.png",
+      "/_app/immutable/assets/0.n6Ef8_ah.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-960.webp",
+      "/_app/immutable/nodes/1.4LHxFjHf.js",
+      "/assets/images/favicon.png",
+      "/_app/immutable/chunks/DFXwMbYi.js",
+      "/assets/video/poster.jpg",
+      "/assets/video/intro-mobile.mp4"
+    ]
+  },
+  "svelte-reduced-motion": {
+    "ready": {
+      "ms": 107,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [
+        "Big Shoulders Display Teaser",
+        "Hanken Grotesk Teaser",
+        "JetBrains Mono Teaser"
+      ],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 0,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [],
+      "trace": [
+        "gate-bypassed",
+        "main-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/_app/immutable/entry/start.By0tDLyP.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      "/_app/immutable/chunks/B2z3bmL6.js",
+      "/_app/immutable/chunks/Db3SUZq6.js",
+      "/_app/immutable/chunks/D388VlRZ.js",
+      "/_app/immutable/chunks/BZeQIS3-.js",
+      "/_app/immutable/entry/app.BsLE-Mbu.js",
+      "/_app/immutable/nodes/0.BHiN6udr.js",
+      "/_app/immutable/nodes/2.DnmpITRm.js",
+      "/_app/immutable/chunks/D3pTH4fh.js",
+      "/_app/immutable/chunks/Dc_MpMF3.js",
+      "/_app/immutable/chunks/l-NR-Aay.js",
+      "/assets/images/logo-main-reference.png",
+      "/_app/immutable/assets/0.n6Ef8_ah.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-960.webp",
+      "/_app/immutable/nodes/1.4LHxFjHf.js",
+      "/assets/images/favicon.png"
+    ]
+  },
+  "reference-delayed-boot": {
+    "before": {
+      "introExists": false,
+      "paints": []
+    },
+    "ready": {
+      "ms": 1453,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 0.54,
+        "complete": true,
+        "size": [
+          385.6,
+          67.3,
+          596,
+          596
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          -41,
+          188.5,
+          1447.9,
+          331.9
+        ]
+      },
+      "skip": [
+        57.4,
+        710.4,
+        81.8,
+        44
+      ],
+      "teaserFaces": [],
+      "heading": [
+        215,
+        431,
+        936,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/assets/images/logo-main-reference.png",
+      "/js/boot.js",
+      "/css/style.css",
+      "/css/intro.css",
+      "/css/immersive.css",
+      "/css/phase-1.css",
+      "/css/phase-2.css",
+      "/css/phase-3.css",
+      "/css/phase-4.css",
+      "/css/cursor.css",
+      "/css/last-signal-entry.css",
+      "/js/cursor.js",
+      "/js/main.js",
+      "/css/last-signal-entry.css",
+      "/js/countdown.js",
+      "/js/intro-media.js",
+      "/js/landing.js",
+      "/js/reveal.js",
+      "/assets/images/grain.png",
+      "/assets/images/logo-main-reference.png",
+      "/assets/images/background-1920.webp",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/anton/anton-latin-400-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/js/countdown-config.js",
+      "/assets/vendor/gsap/index.js",
+      "/assets/vendor/gsap/gsap-core.js",
+      "/assets/vendor/gsap/CSSPlugin.js"
+    ]
+  },
+  "reference-refresh-navigation": {
+    "first": {
+      "ms": 163,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          128,
+          0.0493378076124389,
+          [
+            "intro__host",
+            "intro__edition"
+          ]
+        ]
+      ],
+      "paint": [
+        [
+          "first-paint",
+          112
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "skip-requested",
+        "handoff-ready",
+        "reveal-started",
+        "reveal-cue",
+        "skip-requested",
+        "landed"
+      ]
+    },
+    "refresh": {
+      "ms": 67,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          62,
+          0.0367310224247986,
+          [
+            "landing__center",
+            "landing__replay"
+          ]
+        ]
+      ],
+      "paint": [],
+      "trace": [
+        "gate-bypassed",
+        "main-ready"
+      ]
+    },
+    "hard": {
+      "ms": 63,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [],
+      "trace": [
+        "gate-bypassed",
+        "main-ready"
+      ]
+    },
+    "back": {
+      "ms": 67,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          54,
+          0.03633241224186824,
+          [
+            "landing__center"
+          ]
+        ]
+      ],
+      "paint": [],
+      "trace": [
+        "gate-bypassed",
+        "main-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/assets/images/logo-main-reference.png",
+      "/js/boot.js",
+      "/css/style.css",
+      "/css/intro.css",
+      "/css/immersive.css",
+      "/css/phase-1.css",
+      "/css/phase-2.css",
+      "/css/phase-3.css",
+      "/css/phase-4.css",
+      "/css/cursor.css",
+      "/css/last-signal-entry.css",
+      "/js/cursor.js",
+      "/js/main.js",
+      "/css/last-signal-entry.css",
+      "/js/countdown.js",
+      "/js/intro-media.js",
+      "/js/landing.js",
+      "/js/reveal.js",
+      "/assets/images/grain.png",
+      "/assets/images/logo-main-reference.png",
+      "/assets/images/background-1920.webp",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/anton/anton-latin-400-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/js/countdown-config.js",
+      "/assets/vendor/gsap/index.js",
+      "/assets/vendor/gsap/gsap-core.js",
+      "/assets/vendor/gsap/CSSPlugin.js",
+      "/assets/images/favicon.png",
+      "/",
+      "/assets/images/logo-main-reference.png",
+      "/js/boot.js",
+      "/css/style.css",
+      "/css/intro.css",
+      "/css/immersive.css",
+      "/css/phase-1.css",
+      "/css/phase-2.css",
+      "/css/phase-3.css",
+      "/css/phase-4.css",
+      "/css/cursor.css",
+      "/css/last-signal-entry.css",
+      "/js/cursor.js",
+      "/js/main.js",
+      "/css/last-signal-entry.css",
+      "/js/countdown.js",
+      "/js/intro-media.js",
+      "/js/landing.js",
+      "/js/reveal.js",
+      "/js/countdown-config.js",
+      "/assets/images/grain.png",
+      "/assets/images/background-1920.webp",
+      "/assets/images/logo-main-reference.png",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/images/favicon.png",
+      "/",
+      "/assets/images/logo-main-reference.png",
+      "/js/boot.js",
+      "/css/style.css",
+      "/css/intro.css",
+      "/css/immersive.css",
+      "/css/phase-1.css",
+      "/css/phase-2.css",
+      "/css/phase-3.css",
+      "/css/phase-4.css",
+      "/css/cursor.css",
+      "/css/last-signal-entry.css",
+      "/js/cursor.js",
+      "/js/main.js",
+      "/css/last-signal-entry.css",
+      "/js/countdown.js",
+      "/js/intro-media.js",
+      "/js/landing.js",
+      "/js/reveal.js",
+      "/js/countdown-config.js",
+      "/assets/images/grain.png",
+      "/assets/images/background-1920.webp",
+      "/assets/images/logo-main-reference.png",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/images/favicon.png",
+      "/",
+      "/assets/images/logo-main-reference.png",
+      "/js/boot.js",
+      "/css/style.css",
+      "/css/intro.css",
+      "/css/immersive.css",
+      "/css/phase-1.css",
+      "/css/phase-2.css",
+      "/css/phase-3.css",
+      "/css/phase-4.css",
+      "/css/cursor.css",
+      "/css/last-signal-entry.css",
+      "/js/cursor.js",
+      "/js/main.js",
+      "/css/last-signal-entry.css",
+      "/assets/images/grain.png",
+      "/assets/images/background-1920.webp",
+      "/assets/images/logo-main-reference.png",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/js/countdown.js",
+      "/js/intro-media.js",
+      "/js/landing.js",
+      "/js/reveal.js",
+      "/js/countdown-config.js",
+      "/",
+      "/assets/images/favicon.png",
+      "/assets/images/logo-main-reference.png",
+      "/js/boot.js",
+      "/css/style.css",
+      "/css/intro.css",
+      "/css/immersive.css",
+      "/css/phase-1.css",
+      "/css/phase-2.css",
+      "/css/phase-3.css",
+      "/css/phase-4.css",
+      "/css/cursor.css",
+      "/css/last-signal-entry.css",
+      "/js/cursor.js",
+      "/js/main.js",
+      "/css/last-signal-entry.css",
+      "/js/countdown.js",
+      "/js/intro-media.js",
+      "/js/landing.js",
+      "/js/reveal.js",
+      "/assets/images/grain.png",
+      "/assets/images/background-1920.webp",
+      "/assets/images/logo-main-reference.png",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/js/countdown-config.js",
+      "/assets/images/favicon.png"
+    ]
+  },
+  "reference-hydration": {
+    "before": {
+      "ms": 1172,
+      "stage": null,
+      "handoff": null,
+      "pending": true,
+      "open": false,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          385.6,
+          67.3,
+          596,
+          596
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          42.7,
+          188.5,
+          1280.6,
+          331.9
+        ]
+      },
+      "skip": [
+        57.4,
+        710.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          108,
+          0.0493378076124389,
+          [
+            "intro__host",
+            "intro__edition"
+          ]
+        ]
+      ],
+      "paint": [
+        [
+          "first-paint",
+          92
+        ],
+        [
+          "first-contentful-paint",
+          92
+        ]
+      ],
+      "trace": [
+        "gate-requested"
+      ]
+    },
+    "onMount": {
+      "stage": "gate",
+      "open": true,
+      "logoOpacity": 0.54,
+      "landing": "hidden"
+    },
+    "after": {
+      "ms": 1333,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 0.689349,
+        "complete": true,
+        "size": [
+          385.6,
+          67.3,
+          596,
+          596
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          42.7,
+          188.5,
+          1280.6,
+          331.9
+        ]
+      },
+      "skip": [
+        57.4,
+        710.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          108,
+          0.0493378076124389,
+          [
+            "intro__host",
+            "intro__edition"
+          ]
+        ]
+      ],
+      "paint": [
+        [
+          "first-paint",
+          92
+        ],
+        [
+          "first-contentful-paint",
+          92
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/assets/images/logo-main-reference.png",
+      "/js/boot.js",
+      "/css/style.css",
+      "/css/intro.css",
+      "/css/immersive.css",
+      "/css/phase-1.css",
+      "/css/phase-2.css",
+      "/css/phase-3.css",
+      "/css/phase-4.css",
+      "/css/cursor.css",
+      "/css/last-signal-entry.css",
+      "/js/cursor.js",
+      "/js/main.js",
+      "/css/last-signal-entry.css",
+      "/assets/images/grain.png",
+      "/assets/images/logo-main-reference.png",
+      "/assets/images/background-1920.webp",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/anton/anton-latin-400-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/js/countdown.js",
+      "/js/intro-media.js",
+      "/js/landing.js",
+      "/js/reveal.js",
+      "/js/countdown-config.js",
+      "/assets/vendor/gsap/index.js",
+      "/assets/images/favicon.png",
+      "/assets/vendor/gsap/gsap-core.js",
+      "/assets/vendor/gsap/CSSPlugin.js"
+    ]
+  },
+  "reference-guard": {
+    "before": {
+      "ms": 5052,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [],
+      "heading": [
+        70.9,
+        456,
+        248.2,
+        67.1
+      ],
+      "countdown": [
+        70.9,
+        603.4,
+        248.2,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          132
+        ],
+        [
+          "first-contentful-paint",
+          132
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-module-pending-after-5s"
+      ]
+    },
+    "onMount": {
+      "stage": "gate",
+      "open": true,
+      "logoOpacity": 0.54,
+      "landing": "hidden"
+    },
+    "after": {
+      "ms": 5175,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 0.618628,
+        "complete": true,
+        "size": [
+          6.8,
+          212.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          355.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          132
+        ],
+        [
+          "first-contentful-paint",
+          132
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-module-pending-after-5s",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/assets/images/logo-main-reference.png",
+      "/js/boot.js",
+      "/css/style.css",
+      "/css/intro.css",
+      "/css/immersive.css",
+      "/css/phase-1.css",
+      "/css/phase-2.css",
+      "/css/phase-3.css",
+      "/css/phase-4.css",
+      "/css/cursor.css",
+      "/css/last-signal-entry.css",
+      "/js/cursor.js",
+      "/js/main.js",
+      "/css/last-signal-entry.css",
+      "/assets/images/grain.png",
+      "/assets/images/logo-main-reference.png",
+      "/assets/images/background-960.webp",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/anton/anton-latin-400-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/js/countdown.js",
+      "/js/intro-media.js",
+      "/js/landing.js",
+      "/js/reveal.js",
+      "/js/countdown-config.js",
+      "/assets/vendor/gsap/index.js",
+      "/assets/images/favicon.png",
+      "/assets/vendor/gsap/gsap-core.js",
+      "/assets/vendor/gsap/CSSPlugin.js"
+    ]
+  },
+  "reference-slow-network": {
+    "ready": {
+      "ms": 4732,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 0.54,
+        "complete": false,
+        "size": [
+          6.8,
+          212.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          355.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          4109,
+          0.005962099386871019,
+          [
+            "intro__host"
+          ]
+        ],
+        [
+          4375,
+          0.00004008839965467175,
+          [
+            "intro__edition"
+          ]
+        ]
+      ],
+      "paint": [
+        [
+          "first-paint",
+          1488
+        ],
+        [
+          "first-contentful-paint",
+          1488
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened"
+      ]
+    },
+    "decoded": {
+      "ms": 10218,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          6.8,
+          212.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          355.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          4109,
+          0.005962099386871019,
+          [
+            "intro__host"
+          ]
+        ],
+        [
+          4375,
+          0.00004008839965467175,
+          [
+            "intro__edition"
+          ]
+        ]
+      ],
+      "paint": [
+        [
+          "first-paint",
+          1488
+        ],
+        [
+          "first-contentful-paint",
+          1488
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/assets/images/logo-main-reference.png",
+      "/js/boot.js",
+      "/css/style.css",
+      "/css/intro.css",
+      "/css/immersive.css",
+      "/css/phase-1.css",
+      "/css/phase-2.css",
+      "/css/phase-3.css",
+      "/css/phase-4.css",
+      "/css/cursor.css",
+      "/css/last-signal-entry.css",
+      "/js/cursor.js",
+      "/js/main.js",
+      "/css/last-signal-entry.css",
+      "/assets/images/grain.png",
+      "/assets/images/logo-main-reference.png",
+      "/assets/images/background-960.webp",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/anton/anton-latin-400-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/js/countdown.js",
+      "/js/intro-media.js",
+      "/js/landing.js",
+      "/js/reveal.js",
+      "/js/countdown-config.js",
+      "/assets/vendor/gsap/index.js",
+      "/assets/vendor/gsap/gsap-core.js",
+      "/assets/vendor/gsap/CSSPlugin.js"
+    ]
+  },
+  "reference-delayed-font": {
+    "before": {
+      "ms": 1113,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          385.6,
+          67.3,
+          596,
+          596
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          89.3,
+          188.5,
+          1187.4,
+          331.9
+        ]
+      },
+      "skip": [
+        57.4,
+        710.4,
+        81.8,
+        44
+      ],
+      "teaserFaces": [],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          131,
+          0.05617243684894857,
+          [
+            "intro__host"
+          ]
+        ]
+      ],
+      "paint": [
+        [
+          "first-paint",
+          112
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready"
+      ]
+    },
+    "after": {
+      "ms": 1171,
+      "stage": "gate",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          385.6,
+          67.3,
+          596,
+          596
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          42.7,
+          188.5,
+          1280.6,
+          331.9
+        ]
+      },
+      "skip": [
+        57.4,
+        710.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [],
+      "heading": [
+        305.1,
+        431,
+        755.7,
+        65.4
+      ],
+      "countdown": [
+        443,
+        552,
+        480,
+        111.6
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [
+        [
+          131,
+          0.05617243684894857,
+          [
+            "intro__host"
+          ]
+        ]
+      ],
+      "paint": [
+        [
+          "first-paint",
+          112
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/assets/images/logo-main-reference.png",
+      "/js/boot.js",
+      "/css/style.css",
+      "/css/intro.css",
+      "/css/immersive.css",
+      "/css/phase-1.css",
+      "/css/phase-2.css",
+      "/css/phase-3.css",
+      "/css/phase-4.css",
+      "/css/cursor.css",
+      "/css/last-signal-entry.css",
+      "/js/cursor.js",
+      "/js/main.js",
+      "/css/last-signal-entry.css",
+      "/js/countdown.js",
+      "/js/intro-media.js",
+      "/js/landing.js",
+      "/js/reveal.js",
+      "/assets/images/grain.png",
+      "/assets/images/logo-main-reference.png",
+      "/assets/images/background-1920.webp",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/anton/anton-latin-400-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/js/countdown-config.js",
+      "/assets/vendor/gsap/index.js",
+      "/assets/vendor/gsap/gsap-core.js",
+      "/assets/vendor/gsap/CSSPlugin.js",
+      "/assets/images/favicon.png"
+    ]
+  },
+  "reference-delayed-landing-font": {
+    "before": {
+      "ms": 104,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [],
+      "heading": [
+        74.4,
+        456,
+        241.2,
+        67.1
+      ],
+      "countdown": [
+        74.4,
+        603.4,
+        241.2,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [],
+      "trace": [
+        "gate-bypassed",
+        "main-ready"
+      ]
+    },
+    "after": {
+      "ms": 176,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          116
+        ],
+        [
+          "first-contentful-paint",
+          116
+        ]
+      ],
+      "trace": [
+        "gate-bypassed",
+        "main-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/assets/images/logo-main-reference.png",
+      "/js/boot.js",
+      "/css/style.css",
+      "/css/intro.css",
+      "/css/immersive.css",
+      "/css/phase-1.css",
+      "/css/phase-2.css",
+      "/css/phase-3.css",
+      "/css/phase-4.css",
+      "/css/cursor.css",
+      "/css/last-signal-entry.css",
+      "/js/cursor.js",
+      "/js/main.js",
+      "/css/last-signal-entry.css",
+      "/js/countdown.js",
+      "/js/intro-media.js",
+      "/js/landing.js",
+      "/js/reveal.js",
+      "/js/countdown-config.js",
+      "/assets/images/grain.png",
+      "/assets/images/background-960.webp",
+      "/assets/images/logo-main-reference.png",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/images/favicon.png"
+    ]
+  },
+  "reference-delayed-film": {
+    "pending": {
+      "ms": 1210,
+      "stage": "video",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          6.8,
+          205.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          348.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          238.7,
+          390,
+          366.6
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          88
+        ],
+        [
+          "first-contentful-paint",
+          88
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "film-requested"
+      ]
+    },
+    "posterArrival": {
+      "ms": 1257,
+      "stage": "video",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          6.8,
+          205.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          348.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          238.7,
+          390,
+          366.6
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          88
+        ],
+        [
+          "first-contentful-paint",
+          88
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "film-requested"
+      ]
+    },
+    "started": {
+      "ms": 1326,
+      "stage": "video",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          6.8,
+          205.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          348.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 1,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 4,
+        "time": 0.012,
+        "videoSize": [
+          0,
+          238.7,
+          390,
+          366.6
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          88
+        ],
+        [
+          "first-contentful-paint",
+          88
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "film-requested",
+        "video-playing"
+      ]
+    },
+    "playing": {
+      "ms": 1525,
+      "stage": "video",
+      "handoff": null,
+      "pending": false,
+      "open": true,
+      "landing": "hidden",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          6.8,
+          205.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          348.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 1,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 4,
+        "time": 0.2114,
+        "videoSize": [
+          0,
+          238.7,
+          390,
+          366.6
+        ],
+        "ambient": true
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          88
+        ],
+        [
+          "first-contentful-paint",
+          88
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "film-requested",
+        "video-playing"
+      ]
+    },
+    "handoff": {
+      "ms": 1603,
+      "stage": "reveal",
+      "handoff": "held-frame",
+      "pending": false,
+      "open": true,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          6.8,
+          205.9,
+          377.1,
+          377.1
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          12.2,
+          348.5,
+          365.6,
+          94.8
+        ]
+      },
+      "skip": [
+        20,
+        786.4,
+        87.6,
+        44
+      ],
+      "teaserFaces": [],
+      "heading": [
+        82.3,
+        465,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        610.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 1,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 4,
+        "time": 0.263,
+        "videoSize": [
+          0,
+          238.7,
+          390,
+          366.6
+        ],
+        "ambient": true
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          88
+        ],
+        [
+          "first-contentful-paint",
+          88
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "film-requested",
+        "video-playing",
+        "skip-requested",
+        "handoff-ready",
+        "reveal-started",
+        "reveal-cue"
+      ]
+    },
+    "landed": {
+      "ms": 1635,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [
+        [
+          "first-paint",
+          88
+        ],
+        [
+          "first-contentful-paint",
+          88
+        ]
+      ],
+      "trace": [
+        "gate-requested",
+        "main-ready",
+        "gate-opened",
+        "gsap-ready",
+        "film-requested",
+        "video-playing",
+        "skip-requested",
+        "handoff-ready",
+        "reveal-started",
+        "reveal-cue",
+        "skip-requested",
+        "landed"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/assets/images/logo-main-reference.png",
+      "/js/boot.js",
+      "/css/style.css",
+      "/css/intro.css",
+      "/css/immersive.css",
+      "/css/phase-1.css",
+      "/css/phase-2.css",
+      "/css/phase-3.css",
+      "/css/phase-4.css",
+      "/css/cursor.css",
+      "/css/last-signal-entry.css",
+      "/js/cursor.js",
+      "/js/main.js",
+      "/css/last-signal-entry.css",
+      "/js/countdown.js",
+      "/js/intro-media.js",
+      "/js/landing.js",
+      "/js/reveal.js",
+      "/assets/images/grain.png",
+      "/assets/images/logo-main-reference.png",
+      "/assets/images/background-960.webp",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/anton/anton-latin-400-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/js/countdown-config.js",
+      "/assets/vendor/gsap/index.js",
+      "/assets/vendor/gsap/gsap-core.js",
+      "/assets/vendor/gsap/CSSPlugin.js",
+      "/assets/images/favicon.png",
+      "/assets/video/poster.jpg",
+      "/assets/video/intro-mobile.mp4"
+    ]
+  },
+  "reference-reduced-motion": {
+    "ready": {
+      "ms": 87,
+      "stage": null,
+      "handoff": null,
+      "pending": false,
+      "open": false,
+      "landing": "visible",
+      "logo": {
+        "opacity": 1,
+        "complete": true,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "host": {
+        "ready": false,
+        "size": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "skip": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "teaserFaces": [],
+      "heading": [
+        82.3,
+        456,
+        225.4,
+        67.1
+      ],
+      "countdown": [
+        82.3,
+        603.4,
+        225.4,
+        88.5
+      ],
+      "media": {
+        "videoOpacity": 0,
+        "mediaOpacity": 1,
+        "fallback": 1,
+        "frame": 0,
+        "time": 0,
+        "videoSize": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ambient": false
+      },
+      "layoutShift": [],
+      "paint": [],
+      "trace": [
+        "gate-bypassed",
+        "main-ready"
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/assets/images/logo-main-reference.png",
+      "/js/boot.js",
+      "/css/style.css",
+      "/css/intro.css",
+      "/css/immersive.css",
+      "/css/phase-1.css",
+      "/css/phase-2.css",
+      "/css/phase-3.css",
+      "/css/phase-4.css",
+      "/css/cursor.css",
+      "/css/last-signal-entry.css",
+      "/js/cursor.js",
+      "/js/main.js",
+      "/css/last-signal-entry.css",
+      "/js/countdown.js",
+      "/js/intro-media.js",
+      "/js/landing.js",
+      "/js/reveal.js",
+      "/assets/images/grain.png",
+      "/assets/images/background-960.webp",
+      "/assets/images/logo-main-reference.png",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/js/countdown-config.js",
+      "/assets/images/favicon.png"
+    ]
+  }
+}

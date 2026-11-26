@@ -1,0 +1,115 @@
+name: EUPHORIA validation
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports:
+          - 127.0.0.1:5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres@127.0.0.1:5432/postgres
+      EUPHORIA_TEST_DATABASE: '1'
+      EUPHORIA_QA_APP_ONLY: '1'
+      EUPHORIA_CHROMIUM: /usr/bin/google-chrome
+      EUPHORIA_AUDIT_EVIDENCE: testing/evidence/ci
+      EUPHORIA_EVIDENCE: testing/evidence/ci/teaser
+      EUPHORIA_STABILITY_EVIDENCE: testing/evidence/ci/stability
+      EUPHORIA_ASSET_EVIDENCE: testing/evidence/ci/assets
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Install and check source
+        run: |
+          node --version
+          npm --version
+          "$EUPHORIA_CHROMIUM" --version
+          npm ci
+          npm run check
+          npm run lint --if-present
+          mkdir -p "$EUPHORIA_AUDIT_EVIDENCE"
+          npm audit --audit-level=high --json | tee "$EUPHORIA_AUDIT_EVIDENCE/npm-audit.json"
+        shell: bash
+      - name: Build and test root deployment
+        run: |
+          npm run build
+          npm run db:migrate -- --apply
+          npm run db:migrate -- --apply
+          npm run test:runtime
+          npm run test:model
+          npm run test:teaser
+          npm run test:stability
+          npm run test:assets
+          npm run test:devices
+          npm run test:game
+          npm run test:relay
+          node testing/easter-font.mjs
+          node testing/game-journey.mjs
+          node testing/game-performance.mjs
+      - name: Rehearse legacy import in an isolated database
+        run: |
+          node --input-type=module -e 'import pg from "pg"; const c = new pg.Client({connectionString:process.env.DATABASE_URL}); await c.connect(); try { await c.query("CREATE DATABASE euphoria_ci_import"); } finally { await c.end(); }'
+          export DATABASE_URL=postgresql://postgres@127.0.0.1:5432/euphoria_ci_import
+          npm run db:migrate -- --apply
+          node testing/migration.mjs
+      - name: Build and test prefixed deployment
+        env:
+          EUPHORIA_BASE: /euphoria
+        run: |
+          npm run build
+          npm run test:runtime
+          npm run test:assets
+          node testing/base-path.mjs
+      - name: Package and smoke-test Linux runtime
+        run: |
+          npm run build
+          release="$RUNNER_TEMP/euphoria-runtime"
+          mkdir -p "$release"
+          cp -r build "$release/"
+          cp package.json package-lock.json "$release/"
+          cd "$release"
+          npm ci --omit=dev
+          HOST=127.0.0.1 PORT=3099 NODE_ENV=production EUPHORIA_ALLOW_LOCAL=1 node build &
+          server=$!
+          trap 'kill -TERM "$server" 2>/dev/null || true' EXIT
+          curl --retry 10 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:3099/api/health
+          curl -fsS http://127.0.0.1:3099/api/ready
+          curl -fsS http://127.0.0.1:3099/api/last-signal/leaderboard -o /dev/null
+          kill -TERM "$server"
+          timeout 15s tail --pid="$server" -f /dev/null
+          wait "$server"
+          trap - EXIT
+          zip -q -r "$RUNNER_TEMP/euphoria-azure-root.zip" build node_modules package.json package-lock.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          path: ${{ runner.temp }}/euphoria-azure-root.zip
+          archive: false
+          if-no-files-found: error
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: ${{ !cancelled() }}
+        with:
+          name: euphoria-ci-evidence
+          path: testing/evidence/ci
+          if-no-files-found: warn

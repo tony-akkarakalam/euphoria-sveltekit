@@ -1,0 +1,7 @@
+
+> euphoria-sveltekit@0.1.0 db:migrate
+> node scripts/db-migrate.mjs --apply
+
+Applied 001_identity.sql
+Applied 002_ranked.sql
+Applied 003_legacy.sql

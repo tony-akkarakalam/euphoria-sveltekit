@@ -1,0 +1,159 @@
+[
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "touch": true,
+    "geometryDiff": 0,
+    "canvas": {
+      "x": 32,
+      "y": 93.25,
+      "width": 256,
+      "height": 321
+    }
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 640
+    },
+    "touch": true,
+    "geometryDiff": 0,
+    "canvas": {
+      "x": 13,
+      "y": 99.765625,
+      "width": 294,
+      "height": 367
+    }
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 640
+    },
+    "touch": true,
+    "geometryDiff": 0,
+    "canvas": {
+      "x": 22,
+      "y": 93.109375,
+      "width": 316,
+      "height": 394.96875
+    }
+  },
+  {
+    "viewport": {
+      "width": 375,
+      "height": 667
+    },
+    "touch": true,
+    "geometryDiff": 0,
+    "canvas": {
+      "x": 21,
+      "y": 93.15625,
+      "width": 333,
+      "height": 417
+    }
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "touch": true,
+    "geometryDiff": 0,
+    "canvas": {
+      "x": 13,
+      "y": 158.6875,
+      "width": 364,
+      "height": 455
+    }
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "touch": true,
+    "geometryDiff": 0,
+    "canvas": {
+      "x": 13,
+      "y": 177.6875,
+      "width": 404,
+      "height": 505
+    }
+  },
+  {
+    "viewport": {
+      "width": 568,
+      "height": 320
+    },
+    "touch": true,
+    "geometryDiff": 0,
+    "canvas": {
+      "x": 153.796875,
+      "y": 93.171875,
+      "width": 158,
+      "height": 198
+    }
+  },
+  {
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "touch": true,
+    "geometryDiff": 0,
+    "canvas": {
+      "x": 79,
+      "y": 96.09375,
+      "width": 610,
+      "height": 763
+    }
+  },
+  {
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "touch": false,
+    "geometryDiff": 0,
+    "canvas": {
+      "x": 426,
+      "y": 96.078125,
+      "width": 514,
+      "height": 643
+    }
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "touch": false,
+    "geometryDiff": 0,
+    "canvas": {
+      "x": 410,
+      "y": 96.078125,
+      "width": 620,
+      "height": 775
+    }
+  },
+  {
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "touch": false,
+    "geometryDiff": 0,
+    "canvas": {
+      "x": 578,
+      "y": 96.078125,
+      "width": 764,
+      "height": 955
+    }
+  },
+  {
+    "naturalEnd": "197 points · 0:16 survival · 0 energy. Practice flight."
+  }
+]

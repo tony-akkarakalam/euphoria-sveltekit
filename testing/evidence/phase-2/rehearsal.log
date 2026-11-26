@@ -1,0 +1,65 @@
+{
+  "counts": {
+    "players": 8,
+    "best": 5,
+    "recent": 5,
+    "eligible": 10,
+    "duplicateRecent": 0,
+    "duplicateNames": 0,
+    "liveSessions": 1,
+    "expiredSessions": 0,
+    "liveRuns": 0,
+    "expiredRuns": 2,
+    "rateBuckets": 5,
+    "invalid": 0
+  },
+  "issues": [],
+  "sessionPolicy": "preserve-unexpired",
+  "legacyRuns": "drain",
+  "mode": "--dry-run",
+  "status": "validated"
+}
+{
+  "counts": {
+    "players": 8,
+    "best": 5,
+    "recent": 5,
+    "eligible": 10,
+    "duplicateRecent": 0,
+    "duplicateNames": 0,
+    "liveSessions": 1,
+    "expiredSessions": 0,
+    "liveRuns": 0,
+    "expiredRuns": 2,
+    "rateBuckets": 5,
+    "invalid": 0
+  },
+  "issues": [],
+  "sessionPolicy": "preserve-unexpired",
+  "legacyRuns": "drain",
+  "mode": "--apply",
+  "status": "applied",
+  "boardMatches": true,
+  "representedBests": 5
+}
+{
+  "counts": {
+    "players": 8,
+    "best": 5,
+    "recent": 5,
+    "eligible": 10,
+    "duplicateRecent": 0,
+    "duplicateNames": 0,
+    "liveSessions": 1,
+    "expiredSessions": 0,
+    "liveRuns": 0,
+    "expiredRuns": 2,
+    "rateBuckets": 5,
+    "invalid": 0
+  },
+  "issues": [],
+  "sessionPolicy": "preserve-unexpired",
+  "legacyRuns": "drain",
+  "mode": "--apply",
+  "status": "already-applied"
+}

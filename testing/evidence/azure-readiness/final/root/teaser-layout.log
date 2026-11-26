@@ -1,0 +1,28 @@
+
+> euphoria-sveltekit@0.1.0 test:teaser
+> node testing/teaser-parity.mjs
+
+Chromium 158.0.8127.37 · build and read-only reference over loopback
+gate-320x568.jpg · 0.000% changed pixels (>18/255)
+landing-320x568.jpg · 0.048% changed pixels (>18/255)
+gate-320x640.jpg · 0.000% changed pixels (>18/255)
+landing-320x640.jpg · 0.000% changed pixels (>18/255)
+gate-360x640.jpg · 0.000% changed pixels (>18/255)
+landing-360x640.jpg · 0.000% changed pixels (>18/255)
+gate-375x667.jpg · 0.000% changed pixels (>18/255)
+landing-375x667.jpg · 0.000% changed pixels (>18/255)
+gate-390x844.jpg · 0.000% changed pixels (>18/255)
+landing-390x844.jpg · 0.000% changed pixels (>18/255)
+gate-430x932.jpg · 0.000% changed pixels (>18/255)
+landing-430x932.jpg · 0.000% changed pixels (>18/255)
+gate-568x320.jpg · 0.000% changed pixels (>18/255)
+landing-568x320.jpg · 0.000% changed pixels (>18/255)
+gate-768x1024.jpg · 0.000% changed pixels (>18/255)
+landing-768x1024.jpg · 0.000% changed pixels (>18/255)
+gate-1366x768.jpg · 0.000% changed pixels (>18/255)
+landing-1366x768.jpg · 0.000% changed pixels (>18/255)
+gate-1440x900.jpg · 0.000% changed pixels (>18/255)
+landing-1440x900.jpg · 0.000% changed pixels (>18/255)
+gate-1920x1080.jpg · 0.000% changed pixels (>18/255)
+landing-1920x1080.jpg · 0.000% changed pixels (>18/255)
+Selected teaser parity checks passed.

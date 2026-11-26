@@ -1,0 +1,80 @@
+[
+  {
+    "path": "fonts\\anton\\anton-latin-400-normal.woff2",
+    "bytes": 18612,
+    "sha256": "D0FA07FF63DD60CBC0E2F58E29C802DCA2A5AE0276C999F59C6111AB7BBAEC3B",
+    "matches": true
+  },
+  {
+    "path": "fonts\\big-shoulders-display\\big-shoulders-display-latin-800-normal.woff2",
+    "bytes": 14556,
+    "sha256": "088F423F09136BC96B5A7CC7232D671A1AD06A5FF1CF90CD1E24A8D9809D471C",
+    "matches": true
+  },
+  {
+    "path": "fonts\\hanken-grotesk\\hanken-grotesk-latin-wght-normal.woff2",
+    "bytes": 34704,
+    "sha256": "E9201EDDF1D41D0B62253295D869CE3CF65768F7102B797F02C7F8C876B4A9D5",
+    "matches": true
+  },
+  {
+    "path": "fonts\\jetbrains-mono\\jetbrains-mono-latin-wght-normal.woff2",
+    "bytes": 40404,
+    "sha256": "18BE452724BFDC236C074CA94A249A7F41A86752C7D04AB258CE9ED5651F6A7E",
+    "matches": true
+  },
+  {
+    "path": "images\\background-1920.webp",
+    "bytes": 63588,
+    "sha256": "A155C6B74BD82AA011764F898403C774CFD907247714382C10441C7613D5B77F",
+    "matches": true
+  },
+  {
+    "path": "images\\background-960.webp",
+    "bytes": 26266,
+    "sha256": "7AB844D64487ACE84154DEDB5E9A012689E8446E3878FCCBED6935F23140F718",
+    "matches": true
+  },
+  {
+    "path": "images\\favicon.png",
+    "bytes": 8618,
+    "sha256": "BD629D431DB034EF3E82A44FB1D7470973EDBC17D215CCDCE75AA30F3E73FAA5",
+    "matches": true
+  },
+  {
+    "path": "images\\grain.png",
+    "bytes": 16580,
+    "sha256": "534ACE2593A1F5B977CA0EBB133A915FE25205A0BF84ADC67E15D116F909FCFA",
+    "matches": true
+  },
+  {
+    "path": "images\\logo-main-reference.png",
+    "bytes": 292204,
+    "sha256": "239342CC6EE4F71B225D923386EB67B3DAD1981D63CACD1141D178B051945BDE",
+    "matches": true
+  },
+  {
+    "path": "video\\intro-mobile.mp4",
+    "bytes": 1039759,
+    "sha256": "D284998D3738784D5F0AF69E5AF55A8554442E005A8ABB7B55AB79BC1C3031DF",
+    "matches": true
+  },
+  {
+    "path": "video\\intro-screen.mp4",
+    "bytes": 2278404,
+    "sha256": "381FC3C4844A918B685D1B68360696DE59F142502E0131F8FF979EAD2E3FE4FC",
+    "matches": true
+  },
+  {
+    "path": "video\\intro.webm",
+    "bytes": 1175273,
+    "sha256": "FD143D09A8F3B7FDBA9B63BF3695EA22B9F3B9B82795BE08C706A5B508CA2096",
+    "matches": true
+  },
+  {
+    "path": "video\\poster.jpg",
+    "bytes": 30603,
+    "sha256": "4DF31EADDB7A0DA732CE90C66C5870D2C958149FEF0FC74976197BC31822D90F",
+    "matches": true
+  }
+]

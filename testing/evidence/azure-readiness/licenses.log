@@ -1,0 +1,9 @@
+svelte 5.59.2 MIT >=18
+@sveltejs/kit 3.4.1 MIT >=22.17
+@sveltejs/adapter-node 6.0.6 MIT 
+vite 8.4.0 MIT ^20.19.0 || >=22.12.0
+typescript 6.0.3 Apache-2.0 >=14.17
+pg 8.23.1 MIT >= 16.0.0
+bcryptjs 3.0.3 BSD-3-Clause 
+gsap 3.13.0 Standard 'no charge' license: https://gsap.com/standard-license. 
+playwright-core 1.65.1 Apache-2.0 >=20

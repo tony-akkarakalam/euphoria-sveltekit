@@ -1,0 +1,19 @@
+
+> euphoria-sveltekit@0.1.0 test:devices
+> node testing/device-layout.mjs
+
+PASS 320×568: gate, landing, focus, revelation and practice canvas
+PASS 360×640: gate, landing, focus, revelation and practice canvas
+PASS 375×667: gate, landing, focus, revelation and practice canvas
+PASS 390×844: gate, landing, focus, revelation and practice canvas
+PASS 412×915: gate, landing, focus, revelation and practice canvas
+PASS 768×1024: gate, landing, focus, revelation and practice canvas
+PASS 1024×768: gate, landing, focus, revelation and practice canvas
+PASS 1280×720: gate, landing, focus, revelation and practice canvas
+PASS 1366×768: gate, landing, focus, revelation and practice canvas
+PASS 1440×900: gate, landing, focus, revelation and practice canvas
+PASS 1920×1080: gate, landing, focus, revelation and practice canvas
+PASS 1366×600: gate, landing, focus, revelation and practice canvas
+PASS 1280×550: gate, landing, focus, revelation and practice canvas
+PASS 1024×600: gate, landing, focus, revelation and practice canvas
+PASS live resize, 125% root text scaling at 1024×400 and controls at 1280×350

@@ -1,0 +1,7 @@
+
+> euphoria-sveltekit@0.1.0 test:teaser
+> node testing/teaser-parity.mjs
+
+Chromium 158.0.8127.37 · built teaser and read-only production reference over loopback
+Production HTML/CSP, no private paths, three byte-range responses, one CSS and one emblem transfer, and reduced-motion lazy loading passed.
+Selected teaser parity checks passed.

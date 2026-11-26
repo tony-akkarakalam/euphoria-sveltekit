@@ -1,0 +1,103 @@
+{
+  "base": "/euphoria",
+  "mode": "development",
+  "files": [
+    {
+      "path": "/euphoria/assets/images/background-1920.webp",
+      "bytes": 63588,
+      "type": "image/webp"
+    },
+    {
+      "path": "/euphoria/assets/images/background-960.webp",
+      "bytes": 26266,
+      "type": "image/webp"
+    },
+    {
+      "path": "/euphoria/assets/images/favicon.png",
+      "bytes": 8618,
+      "type": "image/png"
+    },
+    {
+      "path": "/euphoria/assets/images/grain.png",
+      "bytes": 16580,
+      "type": "image/png"
+    },
+    {
+      "path": "/euphoria/assets/images/logo-main-reference.png",
+      "bytes": 292204,
+      "type": "image/png"
+    },
+    {
+      "path": "/euphoria/assets/video/intro-mobile.mp4",
+      "bytes": 1039759,
+      "type": "video/mp4"
+    },
+    {
+      "path": "/euphoria/assets/video/intro-screen.mp4",
+      "bytes": 2278404,
+      "type": "video/mp4"
+    },
+    {
+      "path": "/euphoria/assets/video/intro.webm",
+      "bytes": 1175273,
+      "type": "video/webm"
+    },
+    {
+      "path": "/euphoria/assets/video/poster.jpg",
+      "bytes": 30603,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "/euphoria/assets/fonts/anton/anton-latin-400-normal.woff2",
+      "bytes": 18612,
+      "type": "font/woff2"
+    },
+    {
+      "path": "/euphoria/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "bytes": 14556,
+      "type": "font/woff2"
+    },
+    {
+      "path": "/euphoria/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "bytes": 34704,
+      "type": "font/woff2"
+    },
+    {
+      "path": "/euphoria/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+      "bytes": 40404,
+      "type": "font/woff2"
+    }
+  ],
+  "browsers": [
+    {
+      "mobile": false,
+      "requested": [
+        "/euphoria/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+        "/euphoria/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+        "/euphoria/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+        "/euphoria/assets/images/background-1920.webp",
+        "/euphoria/assets/images/favicon.png",
+        "/euphoria/assets/images/grain.png",
+        "/euphoria/assets/images/logo-main-reference.png",
+        "/euphoria/assets/video/intro-screen.mp4",
+        "/euphoria/assets/video/poster.jpg"
+      ],
+      "issues": []
+    },
+    {
+      "mobile": true,
+      "requested": [
+        "/euphoria/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+        "/euphoria/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+        "/euphoria/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+        "/euphoria/assets/images/background-960.webp",
+        "/euphoria/assets/images/favicon.png",
+        "/euphoria/assets/images/grain.png",
+        "/euphoria/assets/images/logo-main-reference.png",
+        "/euphoria/assets/video/intro-mobile.mp4",
+        "/euphoria/assets/video/poster.jpg"
+      ],
+      "issues": []
+    }
+  ]
+}

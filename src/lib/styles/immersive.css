@@ -1,0 +1,159 @@
+.landing .scenery__art {
+    transform: var(--depth-transform, none);
+    transition: transform 1.28s cubic-bezier(.18, .65, .22, 1);
+}
+
+.intro__enter,
+.landing .brand {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.brand__year-trigger {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    text-indent: inherit;
+}
+
+.brand__year {
+    position: relative;
+    --resting-edge-opacity: .42;
+}
+
+.brand__year-trigger {
+    position: absolute;
+    inset: -8px -.4rem -20px;
+    inline-size: calc(100% + .8rem);
+    min-block-size: 44px;
+}
+
+.landing__frame { --resting-edge-opacity: .68; }
+
+.landing[data-discovery="edition"] .brand__year,
+.brand__year:focus-within,
+.brand__year:has(button:not(:disabled):hover) {
+    color: color-mix(in srgb, var(--gold) 64%, var(--off-white));
+}
+
+.scenery__discovery,
+.scenery__discovery::before,
+.scenery__discovery::after {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.scenery__discovery::before,
+.scenery__discovery::after {
+    inset: -10%;
+    opacity: 0;
+    content: "";
+}
+
+.scenery__discovery::before {
+    background: radial-gradient(ellipse 34% 12% at 52% 47%, rgb(200 222 221 / .3), rgb(108 131 121 / .14) 47%, transparent 83%);
+    transform: rotate(-17deg);
+}
+
+.scenery__discovery::after {
+    background:
+        radial-gradient(ellipse 45% 39% at 83% 65%, rgb(165 111 72 / .48), transparent 78%),
+        radial-gradient(ellipse 35% 37% at 18% 24%, rgb(142 167 160 / .18), transparent 77%),
+        radial-gradient(ellipse 48% 32% at 70% 81%, rgb(128 88 59 / .30), transparent 79%);
+}
+
+@supports (mask-image: url("")) {
+    .landing .brand__glint::before {
+        position: absolute;
+        pointer-events: none;
+        opacity: 0;
+        content: "";
+        inset: -10%;
+        background:
+            radial-gradient(ellipse 28% 42% at 53% 50%, rgb(200 222 221 / .27), rgb(142 167 160 / .11) 55%, transparent 95%),
+            radial-gradient(ellipse 27% 7% at 53% 35%, rgb(241 243 241 / .13), transparent 94%);
+        transform: translate3d(var(--reflection-x, 0), var(--reflection-y, 0), 0);
+        transition: transform .52s cubic-bezier(.2, .64, .25, 1), opacity .42s ease;
+    }
+
+    .brand__emblem[data-engaged]:not([data-echo]) .brand__glint::before { opacity: .72; }
+
+    .brand__button:focus-visible .brand__glint::before { opacity: .63; }
+}
+
+.landing[data-discovery="silver"] .scenery__discovery::before {
+    animation: silver-reflection 1.38s cubic-bezier(.28, .18, .24, 1) both;
+}
+
+.landing[data-discovery="edition"] .scenery__discovery::after {
+    animation: edition-light 2.24s cubic-bezier(.26, .18, .2, 1) both;
+}
+
+.landing[data-discovery="edition"] .scenery__spot { animation: edition-art 2.24s ease both; }
+
+.landing[data-discovery="edition"] :is(.brand__year, .landing__frame)::before,
+.landing[data-discovery="edition"] :is(.brand__year, .landing__frame)::after {
+    animation: edition-edge 1.84s .10s ease both;
+}
+
+.landing[data-discovery] .scenery__discovery::before,
+.landing[data-discovery] .scenery__discovery::after,
+.landing[data-discovery] .scenery__spot,
+.landing[data-discovery] :is(.brand__year, .landing__frame)::before,
+.landing[data-discovery] :is(.brand__year, .landing__frame)::after,
+.landing .brand__emblem[data-echo]::before,
+.landing .brand__emblem[data-echo] .brand__echo::before {
+    animation-play-state: var(--ambient-play-state, running);
+}
+
+@keyframes silver-reflection {
+    0% { transform: translate3d(-8%, 5%, 0) rotate(-15deg); opacity: 0; }
+    44% { opacity: .72; }
+    100% { transform: translate3d(9%, -6%, 0) rotate(-19deg); opacity: 0; }
+}
+
+@keyframes edition-light {
+    0% { transform: translate3d(4%, 3%, 0) scale(.98); opacity: 0; }
+    40%, 56% { opacity: .9; }
+    100% { transform: translate3d(-3%, -1%, 0) scale(1.04); opacity: 0; }
+}
+
+@keyframes edition-art {
+    0%, 100% { opacity: .18; }
+    42%, 53% { opacity: .38; }
+}
+
+@keyframes edition-edge {
+    0%, 100% { opacity: var(--resting-edge-opacity); scale: 1; }
+    47% { opacity: .96; scale: 1.37 1; }
+}
+
+@media (max-width: 640px) {
+    .scenery__discovery::after {
+        background:
+            radial-gradient(ellipse 58% 41% at 97% 61%, rgb(165 111 72 / .46), transparent 81%),
+            radial-gradient(ellipse 47% 29% at 11% 24%, rgb(142 167 160 / .17), transparent 77%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .landing .scenery__art,
+    .landing .brand__glint::before { transition: none; }
+
+    .landing[data-discovery] .scenery__discovery::before,
+    .landing[data-discovery] .scenery__discovery::after,
+    .landing[data-discovery] .scenery__spot,
+    .landing[data-discovery] :is(.brand__year, .landing__frame)::before,
+    .landing[data-discovery] :is(.brand__year, .landing__frame)::after { animation: none; }
+
+    .landing[data-discovery="silver"] .scenery__discovery::before { opacity: .52; }
+    .landing[data-discovery="edition"] .scenery__discovery::after { opacity: .81; }
+    .landing[data-discovery="edition"] .scenery__spot { opacity: .29; }
+    .landing[data-discovery="edition"] :is(.brand__year, .landing__frame)::before,
+    .landing[data-discovery="edition"] :is(.brand__year, .landing__frame)::after { opacity: .94; }
+}

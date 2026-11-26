@@ -1,0 +1,2 @@
+GSAP 3.13.0 is copyright GreenSock and distributed under the GSAP Standard “No Charge” License.
+The full license is available from the copyright holder at https://gsap.com/standard-license/.

@@ -1,0 +1,135 @@
+{
+  "comparisons": [],
+  "measurements": {
+    "reducedMotionResources": [
+      {
+        "file": "/_app/immutable/entry/start.DVpZiQNO.js",
+        "initiator": "other",
+        "transferred": 613,
+        "decoded": 620
+      },
+      {
+        "file": "/_app/immutable/entry/payload.DSmR2FwN.js",
+        "initiator": "other",
+        "transferred": 360,
+        "decoded": 65
+      },
+      {
+        "file": "/_app/immutable/chunks/DUTjbZNf.js",
+        "initiator": "other",
+        "transferred": 1065,
+        "decoded": 1732
+      },
+      {
+        "file": "/_app/immutable/chunks/D388VlRZ.js",
+        "initiator": "other",
+        "transferred": 1979,
+        "decoded": 4209
+      },
+      {
+        "file": "/_app/immutable/chunks/85PeItnC.js",
+        "initiator": "other",
+        "transferred": 15906,
+        "decoded": 45268
+      },
+      {
+        "file": "/_app/immutable/chunks/CRL1ahXd.js",
+        "initiator": "other",
+        "transferred": 13597,
+        "decoded": 40014
+      },
+      {
+        "file": "/_app/immutable/chunks/BaYVhEbB.js",
+        "initiator": "other",
+        "transferred": 903,
+        "decoded": 1600
+      },
+      {
+        "file": "/_app/immutable/entry/app.Y_WJl6zU.js",
+        "initiator": "other",
+        "transferred": 945,
+        "decoded": 1637
+      },
+      {
+        "file": "/_app/immutable/nodes/0.C4TeWZYQ.js",
+        "initiator": "other",
+        "transferred": 416,
+        "decoded": 146
+      },
+      {
+        "file": "/_app/immutable/nodes/2.x3p8Mect.js",
+        "initiator": "other",
+        "transferred": 8724,
+        "decoded": 26210
+      },
+      {
+        "file": "/_app/immutable/chunks/CA58XPxh.js",
+        "initiator": "other",
+        "transferred": 364,
+        "decoded": 60
+      },
+      {
+        "file": "/_app/immutable/chunks/CLZ5-JSW.js",
+        "initiator": "other",
+        "transferred": 1823,
+        "decoded": 3813
+      },
+      {
+        "file": "/_app/immutable/chunks/CZoAd1xK.js",
+        "initiator": "other",
+        "transferred": 1755,
+        "decoded": 5054
+      },
+      {
+        "file": "/assets/images/logo-main-reference.png",
+        "initiator": "link",
+        "transferred": 292504,
+        "decoded": 292204
+      },
+      {
+        "file": "/_app/immutable/assets/0.n6Ef8_ah.css",
+        "initiator": "link",
+        "transferred": 29830,
+        "decoded": 76332
+      },
+      {
+        "file": "/assets/images/grain.png",
+        "initiator": "css",
+        "transferred": 16880,
+        "decoded": 16580
+      },
+      {
+        "file": "/assets/images/background-960.webp",
+        "initiator": "css",
+        "transferred": 26566,
+        "decoded": 26266
+      },
+      {
+        "file": "/_app/immutable/nodes/1.CFN55LqT.js",
+        "initiator": "script",
+        "transferred": 694,
+        "decoded": 732
+      },
+      {
+        "file": "/assets/images/favicon.png",
+        "initiator": "other",
+        "transferred": 8918,
+        "decoded": 8618
+      }
+    ],
+    "mobileVideo": {
+      "encode": "intro-mobile.mp4",
+      "injectedDelayMs": 5200,
+      "rotated": true
+    },
+    "countdown": {
+      "testedTimezone": "America/Los_Angeles",
+      "cutoff": "2027-01-29T04:30:00Z"
+    },
+    "revelation": {
+      "firstLine": 1.16,
+      "secondLine": 2.86,
+      "totalSeconds": 4.83
+    }
+  }
+}

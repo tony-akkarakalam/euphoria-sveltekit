@@ -1,0 +1,151 @@
+{
+  "comparisons": [],
+  "measurements": {
+    "reducedMotionResources": [
+      {
+        "file": "/euphoria/_app/immutable/assets/0.DGgbYf5T.css",
+        "initiator": "link",
+        "transferred": 10105,
+        "decoded": 50092
+      },
+      {
+        "file": "/euphoria/_app/immutable/entry/start.XfzJrBDx.js",
+        "initiator": "script",
+        "transferred": 8082,
+        "decoded": 21857
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/Dz9TkEIF.js",
+        "initiator": "script",
+        "transferred": 12147,
+        "decoded": 34658
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/BmrNj-t-.js",
+        "initiator": "script",
+        "transferred": 2837,
+        "decoded": 6138
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/PPVm8Dsz.js",
+        "initiator": "script",
+        "transferred": 896,
+        "decoded": 1232
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/B7yVeLtI.js",
+        "initiator": "script",
+        "transferred": 506,
+        "decoded": 319
+      },
+      {
+        "file": "/euphoria/_app/immutable/entry/app.6M5NhLwf.js",
+        "initiator": "script",
+        "transferred": 2796,
+        "decoded": 5949
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/Ba3mtC1i.js",
+        "initiator": "script",
+        "transferred": 3218,
+        "decoded": 7131
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/M4dl-yTx.js",
+        "initiator": "script",
+        "transferred": 947,
+        "decoded": 1231
+      },
+      {
+        "file": "/euphoria/_app/immutable/nodes/0.AUocoNa8.js",
+        "initiator": "script",
+        "transferred": 505,
+        "decoded": 326
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/BQS2jheY.js",
+        "initiator": "script",
+        "transferred": 944,
+        "decoded": 1490
+      },
+      {
+        "file": "/euphoria/_app/immutable/nodes/2.Bp_HQGyL.js",
+        "initiator": "script",
+        "transferred": 372,
+        "decoded": 88
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/K4n58lfW.js",
+        "initiator": "script",
+        "transferred": 2413,
+        "decoded": 6474
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/BKaBudOl.js",
+        "initiator": "script",
+        "transferred": 9709,
+        "decoded": 28592
+      },
+      {
+        "file": "/euphoria/assets/images/logo-main-reference.png",
+        "initiator": "link",
+        "transferred": 292504,
+        "decoded": 292204
+      },
+      {
+        "file": "/euphoria/intro-boot.js",
+        "initiator": "script",
+        "transferred": 1468,
+        "decoded": 3468
+      },
+      {
+        "file": "/euphoria/assets/images/grain.png",
+        "initiator": "css",
+        "transferred": 16880,
+        "decoded": 16580
+      },
+      {
+        "file": "/euphoria/assets/images/background-960.webp",
+        "initiator": "css",
+        "transferred": 26566,
+        "decoded": 26266
+      },
+      {
+        "file": "/euphoria/assets/images/logo-main-reference.png",
+        "initiator": "css",
+        "transferred": 0,
+        "decoded": 292204
+      },
+      {
+        "file": "/euphoria/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+        "initiator": "css",
+        "transferred": 40704,
+        "decoded": 40404
+      },
+      {
+        "file": "/euphoria/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+        "initiator": "css",
+        "transferred": 14856,
+        "decoded": 14556
+      },
+      {
+        "file": "/euphoria/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+        "initiator": "css",
+        "transferred": 35004,
+        "decoded": 34704
+      },
+      {
+        "file": "/euphoria/_app/immutable/nodes/1.DhCbjD1q.js",
+        "initiator": "script",
+        "transferred": 725,
+        "decoded": 792
+      },
+      {
+        "file": "/euphoria/assets/images/favicon.png",
+        "initiator": "other",
+        "transferred": 8918,
+        "decoded": 8618
+      }
+    ]
+  }
+}

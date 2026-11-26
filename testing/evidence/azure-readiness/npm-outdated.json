@@ -1,0 +1,23 @@
+{
+  "@types/node": {
+    "current": "22.20.7",
+    "wanted": "22.20.7",
+    "latest": "26.6.11",
+    "dependent": "euphoria-sveltekit",
+    "location": "C:\\Users\\Tony\\Downloads\\EUPHORIA-FINAL\\euphoria-sveltekit\\node_modules\\@types\\node"
+  },
+  "gsap": {
+    "current": "3.13.0",
+    "wanted": "3.13.0",
+    "latest": "3.15.1",
+    "dependent": "euphoria-sveltekit",
+    "location": "C:\\Users\\Tony\\Downloads\\EUPHORIA-FINAL\\euphoria-sveltekit\\node_modules\\gsap"
+  },
+  "typescript": {
+    "current": "6.0.3",
+    "wanted": "6.0.3",
+    "latest": "7.0.2",
+    "dependent": "euphoria-sveltekit",
+    "location": "C:\\Users\\Tony\\Downloads\\EUPHORIA-FINAL\\euphoria-sveltekit\\node_modules\\typescript"
+  }
+}

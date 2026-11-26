@@ -1,0 +1,227 @@
+{
+  "desktop": {
+    "shifts": [],
+    "paints": [
+      [
+        "first-paint",
+        504
+      ],
+      [
+        "first-contentful-paint",
+        504
+      ]
+    ],
+    "fonts": [
+      [
+        "Big Shoulders Display",
+        "unloaded"
+      ],
+      [
+        "Hanken Grotesk",
+        "unloaded"
+      ],
+      [
+        "JetBrains Mono",
+        "unloaded"
+      ],
+      [
+        "Big Shoulders Display Teaser",
+        "loaded"
+      ],
+      [
+        "Hanken Grotesk Teaser",
+        "loaded"
+      ],
+      [
+        "JetBrains Mono Teaser",
+        "loaded"
+      ],
+      [
+        "Anton",
+        "loaded"
+      ]
+    ]
+  },
+  "mobile": {
+    "shifts": [],
+    "paints": [
+      [
+        "first-paint",
+        192
+      ],
+      [
+        "first-contentful-paint",
+        192
+      ]
+    ],
+    "fonts": [
+      [
+        "Big Shoulders Display",
+        "unloaded"
+      ],
+      [
+        "Hanken Grotesk",
+        "unloaded"
+      ],
+      [
+        "JetBrains Mono",
+        "unloaded"
+      ],
+      [
+        "Big Shoulders Display Teaser",
+        "loaded"
+      ],
+      [
+        "Hanken Grotesk Teaser",
+        "loaded"
+      ],
+      [
+        "JetBrains Mono Teaser",
+        "loaded"
+      ],
+      [
+        "Anton",
+        "loaded"
+      ]
+    ]
+  },
+  "slow": {
+    "shifts": [
+      {
+        "ms": 1529,
+        "value": 0.006165737802392591,
+        "sources": [
+          {
+            "name": "#text",
+            "old": {
+              "x": 0,
+              "y": 342.4609375,
+              "width": 390,
+              "height": 159,
+              "top": 342.4609375,
+              "right": 390,
+              "bottom": 501.4609375,
+              "left": 0
+            },
+            "new": {
+              "x": 12.171875,
+              "y": 322.4609375,
+              "width": 365.625,
+              "height": 159,
+              "top": 322.4609375,
+              "right": 377.796875,
+              "bottom": 481.4609375,
+              "left": 12.171875
+            }
+          },
+          {
+            "name": "intro__edition",
+            "old": {
+              "x": 125.5625,
+              "y": 206.671875,
+              "width": 138.859375,
+              "height": 16.015625,
+              "top": 206.671875,
+              "right": 264.421875,
+              "bottom": 222.6875,
+              "left": 125.5625
+            },
+            "new": {
+              "x": 120.859375,
+              "y": 206.671875,
+              "width": 148.28125,
+              "height": 16.015625,
+              "top": 206.671875,
+              "right": 269.140625,
+              "bottom": 222.6875,
+              "left": 120.859375
+            }
+          }
+        ]
+      }
+    ],
+    "paints": [
+      [
+        "first-paint",
+        1524
+      ],
+      [
+        "first-contentful-paint",
+        1524
+      ]
+    ],
+    "fonts": [
+      [
+        "Big Shoulders Display",
+        "unloaded"
+      ],
+      [
+        "Hanken Grotesk",
+        "unloaded"
+      ],
+      [
+        "JetBrains Mono",
+        "unloaded"
+      ],
+      [
+        "Big Shoulders Display Teaser",
+        "loaded"
+      ],
+      [
+        "Hanken Grotesk Teaser",
+        "loaded"
+      ],
+      [
+        "JetBrains Mono Teaser",
+        "loaded"
+      ],
+      [
+        "Anton",
+        "loaded"
+      ]
+    ]
+  },
+  "reduced": {
+    "shifts": [],
+    "paints": [
+      [
+        "first-paint",
+        276
+      ],
+      [
+        "first-contentful-paint",
+        276
+      ]
+    ],
+    "fonts": [
+      [
+        "Big Shoulders Display",
+        "unloaded"
+      ],
+      [
+        "Hanken Grotesk",
+        "unloaded"
+      ],
+      [
+        "JetBrains Mono",
+        "unloaded"
+      ],
+      [
+        "Big Shoulders Display Teaser",
+        "loaded"
+      ],
+      [
+        "Hanken Grotesk Teaser",
+        "loaded"
+      ],
+      [
+        "JetBrains Mono Teaser",
+        "loaded"
+      ],
+      [
+        "Anton",
+        "unloaded"
+      ]
+    ]
+  }
+}

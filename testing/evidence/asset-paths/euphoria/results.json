@@ -1,0 +1,121 @@
+{
+  "comparisons": [],
+  "measurements": {
+    "reducedMotionResources": [
+      {
+        "file": "/euphoria/_app/immutable/entry/start.CrWvqw8S.js",
+        "initiator": "other",
+        "transferred": 618,
+        "decoded": 665
+      },
+      {
+        "file": "/euphoria/_app/immutable/entry/payload.DSmR2FwN.js",
+        "initiator": "other",
+        "transferred": 360,
+        "decoded": 65
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/DUTjbZNf.js",
+        "initiator": "other",
+        "transferred": 1065,
+        "decoded": 1732
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/0cBwjqBK.js",
+        "initiator": "other",
+        "transferred": 12719,
+        "decoded": 37417
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/Db3SUZq6.js",
+        "initiator": "other",
+        "transferred": 15918,
+        "decoded": 45260
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/I7qStE1t.js",
+        "initiator": "other",
+        "transferred": 1983,
+        "decoded": 4218
+      },
+      {
+        "file": "/euphoria/_app/immutable/entry/app.D7iFiJzK.js",
+        "initiator": "other",
+        "transferred": 947,
+        "decoded": 1771
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/ZmQ1QqE-.js",
+        "initiator": "other",
+        "transferred": 891,
+        "decoded": 1545
+      },
+      {
+        "file": "/euphoria/_app/immutable/nodes/0.C_w_AEP-.js",
+        "initiator": "other",
+        "transferred": 413,
+        "decoded": 146
+      },
+      {
+        "file": "/euphoria/_app/immutable/nodes/2.Cu9GEurS.js",
+        "initiator": "other",
+        "transferred": 8667,
+        "decoded": 26023
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/D3lgTpKn.js",
+        "initiator": "other",
+        "transferred": 364,
+        "decoded": 60
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/Cq8EjvKM.js",
+        "initiator": "other",
+        "transferred": 1765,
+        "decoded": 5054
+      },
+      {
+        "file": "/euphoria/_app/immutable/chunks/C1LDoibf.js",
+        "initiator": "other",
+        "transferred": 1814,
+        "decoded": 3813
+      },
+      {
+        "file": "/euphoria/assets/images/logo-main-reference.png",
+        "initiator": "link",
+        "transferred": 292504,
+        "decoded": 292204
+      },
+      {
+        "file": "/euphoria/_app/immutable/assets/0.QXoxFwcc.css",
+        "initiator": "link",
+        "transferred": 29795,
+        "decoded": 75745
+      },
+      {
+        "file": "/euphoria/assets/images/grain.png",
+        "initiator": "css",
+        "transferred": 16880,
+        "decoded": 16580
+      },
+      {
+        "file": "/euphoria/assets/images/background-960.webp",
+        "initiator": "css",
+        "transferred": 26566,
+        "decoded": 26266
+      },
+      {
+        "file": "/euphoria/_app/immutable/nodes/1.n-QHiOqT.js",
+        "initiator": "script",
+        "transferred": 696,
+        "decoded": 732
+      },
+      {
+        "file": "/euphoria/assets/images/favicon.png",
+        "initiator": "other",
+        "transferred": 8918,
+        "decoded": 8618
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+import assert from 'node:assert/strict';
+import { randomBytes } from 'node:crypto';
+import { chromium } from 'playwright-core';
+import { chromiumOptions, serveBuild } from './fixtures.mjs';
+
+const base = process.env.EUPHORIA_BASE;
+assert(base && base.startsWith('/') && !base.endsWith('/'), 'Build and test with the same non-root EUPHORIA_BASE.');
+const db = new URL(process.env.DATABASE_URL ?? 'about:blank');
+assert.equal(process.env.EUPHORIA_TEST_DATABASE,'1');
+assert(['127.0.0.1','localhost','[::1]'].includes(db.hostname));
+process.env.EUPHORIA_ALLOW_LOCAL = '1';
+process.env.EUPHORIA_RATE_KEY = randomBytes(32).toString('hex');
+const app = await serveBuild(base);
+const browser = await chromium.launch(chromiumOptions());
+try {
+    const context = await browser.newContext({reducedMotion:'reduce'});
+    const page = await context.newPage();
+    const failed = [];
+    page.on('response',response=>{ if (response.status() >= 400) failed.push(new URL(response.url()).pathname); });
+    await page.goto(app.url);
+    assert.equal(await page.locator('.landing__game').getAttribute('href'),base+'/last-signal.html');
+    await page.locator('.landing__game').click();
+    await page.locator('[data-start]:enabled').waitFor();
+    assert.equal(new URL(page.url()).pathname,base+'/last-signal.html');
+    await page.locator('#pilot-name').fill('Base_' + randomBytes(4).toString('hex'));
+    const response = page.waitForResponse(res=>new URL(res.url()).pathname === base+'/api/last-signal/register');
+    await page.locator('[data-register] button').click();
+    assert.equal((await response).status(),201);
+    await page.locator('[data-profile]').waitFor();
+    const [cookie] = (await context.cookies()).filter(cookie=>cookie.name==='euphoria_last_signal');
+    assert.equal(cookie.path,base+'/');
+    assert.equal(cookie.httpOnly,true);
+    await page.reload();
+    await page.locator('[data-profile]').waitFor();
+    await page.getByRole('link',{name:'Return to Euphoria'}).click();
+    await page.locator('.landing').waitFor();
+    await page.locator('.landing__signal').click();
+    await page.locator('.doomsday[open]').waitFor();
+    assert.equal(await page.locator('.doomsday__game').getAttribute('href'),base+'/last-signal.html');
+    assert.deepEqual(failed,[]);
+    console.log(`Chrome base-path run passed for ${base}: teaser, game, relay, cookie scope, reload, return and broadcast link.`);
+} finally { await browser.close(); await app.close(); }

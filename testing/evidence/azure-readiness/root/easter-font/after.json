@@ -1,0 +1,317 @@
+{
+  "delayed": {
+    "first": {
+      "open": false,
+      "pending": "true",
+      "report": [
+        [
+          "Big Shoulders Display",
+          "loading"
+        ],
+        [
+          "Hanken Grotesk",
+          "loading"
+        ],
+        [
+          "JetBrains Mono",
+          "loading"
+        ],
+        [
+          "Big Shoulders Display Teaser",
+          "loaded"
+        ],
+        [
+          "Hanken Grotesk Teaser",
+          "loaded"
+        ],
+        [
+          "JetBrains Mono Teaser",
+          "loaded"
+        ]
+      ],
+      "heading": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "final": {
+      "open": true,
+      "pending": null,
+      "report": [
+        [
+          "Big Shoulders Display",
+          "loaded"
+        ],
+        [
+          "Hanken Grotesk",
+          "loaded"
+        ],
+        [
+          "JetBrains Mono",
+          "loaded"
+        ],
+        [
+          "Big Shoulders Display Teaser",
+          "loaded"
+        ],
+        [
+          "Hanken Grotesk Teaser",
+          "loaded"
+        ],
+        [
+          "JetBrains Mono Teaser",
+          "loaded"
+        ]
+      ],
+      "heading": [
+        20,
+        265.765625,
+        350,
+        81.5
+      ],
+      "labels": [
+        20,
+        497.5,
+        310.9375,
+        59.140625
+      ]
+    },
+    "requests": [
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2"
+    ]
+  },
+  "failed": {
+    "first": {
+      "open": false,
+      "pending": "true",
+      "report": [
+        [
+          "Big Shoulders Display",
+          "loading"
+        ],
+        [
+          "Hanken Grotesk",
+          "loading"
+        ],
+        [
+          "JetBrains Mono",
+          "loading"
+        ],
+        [
+          "Big Shoulders Display Teaser",
+          "loaded"
+        ],
+        [
+          "Hanken Grotesk Teaser",
+          "loaded"
+        ],
+        [
+          "JetBrains Mono Teaser",
+          "loaded"
+        ]
+      ],
+      "heading": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "final": {
+      "open": true,
+      "pending": null,
+      "report": [
+        [
+          "Big Shoulders Display",
+          "error"
+        ],
+        [
+          "Hanken Grotesk",
+          "error"
+        ],
+        [
+          "JetBrains Mono",
+          "error"
+        ],
+        [
+          "Big Shoulders Display Teaser",
+          "loaded"
+        ],
+        [
+          "Hanken Grotesk Teaser",
+          "loaded"
+        ],
+        [
+          "JetBrains Mono Teaser",
+          "loaded"
+        ]
+      ],
+      "heading": [
+        20,
+        212.1875,
+        350,
+        163
+      ],
+      "labels": [
+        20,
+        551.09375,
+        284.921875,
+        59.140625
+      ]
+    },
+    "requests": [
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2"
+    ]
+  },
+  "timeout": {
+    "first": {
+      "open": false,
+      "pending": "true",
+      "report": [
+        [
+          "Big Shoulders Display",
+          "loading"
+        ],
+        [
+          "Hanken Grotesk",
+          "loading"
+        ],
+        [
+          "JetBrains Mono",
+          "loading"
+        ],
+        [
+          "Big Shoulders Display Teaser",
+          "loaded"
+        ],
+        [
+          "Hanken Grotesk Teaser",
+          "loaded"
+        ],
+        [
+          "JetBrains Mono Teaser",
+          "loaded"
+        ]
+      ],
+      "heading": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "final": {
+      "open": true,
+      "pending": null,
+      "report": [
+        [
+          "Big Shoulders Display",
+          "loaded"
+        ],
+        [
+          "Hanken Grotesk",
+          "loaded"
+        ],
+        [
+          "JetBrains Mono",
+          "loaded"
+        ],
+        [
+          "Big Shoulders Display Teaser",
+          "loaded"
+        ],
+        [
+          "Hanken Grotesk Teaser",
+          "loaded"
+        ],
+        [
+          "JetBrains Mono Teaser",
+          "loaded"
+        ]
+      ],
+      "heading": [
+        20,
+        212.1875,
+        350,
+        163
+      ],
+      "labels": [
+        20,
+        551.09375,
+        284.921875,
+        59.140625
+      ]
+    },
+    "requests": [
+      "/assets/fonts/big-shoulders-display/big-shoulders-display-latin-800-normal.woff2",
+      "/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "/assets/fonts/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2"
+    ],
+    "timedOut": {
+      "open": true,
+      "pending": null,
+      "report": [
+        [
+          "Big Shoulders Display",
+          "loading"
+        ],
+        [
+          "Hanken Grotesk",
+          "loading"
+        ],
+        [
+          "JetBrains Mono",
+          "loading"
+        ],
+        [
+          "Big Shoulders Display Teaser",
+          "loaded"
+        ],
+        [
+          "Hanken Grotesk Teaser",
+          "loaded"
+        ],
+        [
+          "JetBrains Mono Teaser",
+          "loaded"
+        ]
+      ],
+      "heading": [
+        20,
+        212.1875,
+        350,
+        163
+      ],
+      "labels": [
+        20,
+        551.09375,
+        284.921875,
+        59.140625
+      ]
+    }
+  }
+}

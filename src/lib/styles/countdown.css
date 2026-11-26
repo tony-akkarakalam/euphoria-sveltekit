@@ -1,0 +1,227 @@
+.landing {
+    --light-gold: #c3ae8e;
+    --stage-gap: clamp(1.15rem, 2.7vh, 1.85rem);
+    grid-template-rows: minmax(0, 1fr) auto minmax(2.75rem, 1fr);
+}
+
+.landing__center { padding-block: clamp(.65rem, 1.4vh, 1.45rem); }
+
+:where(.landing) .brand__year { color: var(--light-gold); }
+
+.announcement h1 {
+    font-size: clamp(2rem, 4.65vw, 4.5rem);
+    letter-spacing: .025em;
+}
+
+.announcement h1 span { color: var(--icy-silver); }
+
+.countdown {
+    --dial-number: clamp(2rem, 4.55vw, 3.35rem);
+    position: relative;
+    isolation: isolate;
+    inline-size: min(100%, 30rem);
+    margin: clamp(1.05rem, 2.7vh, 1.7rem) auto 0;
+    padding: .72rem clamp(.35rem, 2vw, 1.15rem) .78rem;
+    background: radial-gradient(ellipse at 50% 100%, rgb(27 85 60 / .15), transparent 78%);
+}
+
+.countdown::before,
+.countdown::after {
+    position: absolute;
+    inset-inline: 0;
+    block-size: 1px;
+    background: linear-gradient(90deg, transparent, rgb(142 167 160 / .35) 20% 42%,
+        rgb(182 154 114 / .65) 50%, rgb(142 167 160 / .35) 58% 80%, transparent);
+    pointer-events: none;
+    content: "";
+}
+
+.countdown::before { inset-block-start: 0; }
+.countdown::after { inset-block-end: 0; opacity: .53; }
+
+.countdown__status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .62rem;
+    min-block-size: 1.1rem;
+    color: var(--light-gold);
+    font: 500 .6875rem/1.25 var(--mono);
+    letter-spacing: .18em;
+}
+
+.countdown__status::before,
+.countdown__status::after {
+    inline-size: .75rem;
+    block-size: 1px;
+    background: currentColor;
+    opacity: .55;
+    content: "";
+}
+
+.countdown[data-state="running"] .countdown__status {
+    visibility: hidden;
+}
+
+.countdown__dial {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-block-start: .25rem;
+}
+
+.countdown__unit {
+    position: relative;
+    min-inline-size: 0;
+}
+
+.countdown__unit + .countdown__unit::before {
+    position: absolute;
+    inset: 13% auto 13% 0;
+    inline-size: 1px;
+    background: linear-gradient(transparent, rgb(142 167 160 / .46), transparent);
+    content: "";
+}
+
+.countdown__numbers {
+    position: relative;
+    display: grid;
+    place-items: center;
+    block-size: calc(var(--dial-number) * 1.04);
+    overflow: hidden;
+    color: var(--icy-silver);
+    font-family: var(--mono);
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+}
+
+.countdown__value,
+.countdown__prior {
+    font-size: calc(var(--dial-number) * var(--fit, 1));
+    letter-spacing: -.075em;
+    white-space: nowrap;
+}
+
+.countdown__prior {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    opacity: 0;
+    pointer-events: none;
+}
+
+@supports (background-clip: text) {
+    .countdown__value,
+    .countdown__prior {
+        color: transparent;
+        background: linear-gradient(180deg, var(--off-white) 25%, var(--icy-silver) 56%, #a1bbb1 83%);
+        background-clip: text;
+    }
+}
+
+.countdown[data-state="pending"] .countdown__value {
+    color: var(--silver-green);
+    background: none;
+    font-size: calc(var(--dial-number) * .65);
+    letter-spacing: -.13em;
+}
+
+.countdown__label {
+    display: block;
+    color: var(--icy-silver);
+    font: 500 clamp(.625rem, 1.35vw, .72rem)/1.3 var(--mono);
+    letter-spacing: .12em;
+}
+
+.scenery__atmosphere {
+    position: absolute;
+    inset: -9%;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse 41% 31% at 51% 71%, rgb(27 85 60 / .19), transparent 85%),
+        radial-gradient(ellipse 26% 36% at 15% 36%, rgb(142 167 160 / .12), transparent 79%),
+        radial-gradient(ellipse 34% 25% at 83% 57%, rgb(108 131 121 / .11), transparent 80%);
+    transform: translate3d(calc(var(--light-x, 0px) * -.55), calc(var(--light-y, 0px) * -.34), 0);
+    transition: transform 1.36s cubic-bezier(.18, .64, .22, 1);
+}
+
+.scenery__atmosphere::before {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 39% 12% at 46% 72%, rgb(142 167 160 / .14), transparent 88%);
+    opacity: .30;
+    transform: rotate(-12deg);
+    content: "";
+}
+
+html[data-ambient] .scenery__atmosphere::before {
+    animation: atmosphere-settle 14s cubic-bezier(.2, .57, .26, 1) both;
+    animation-play-state: var(--ambient-play-state, running);
+}
+
+@keyframes atmosphere-settle {
+    0% { transform: translate3d(-2%, 1%, 0) rotate(-13deg); opacity: .23; }
+    46% { opacity: .52; }
+    100% { transform: translate3d(0, 0, 0) rotate(-12deg); opacity: .30; }
+}
+
+@media (max-width: 640px) {
+    .landing { --stage-gap: clamp(1rem, 3.1vh, 1.65rem); }
+    .landing__center { padding-block: clamp(.65rem, 2vh, 1.2rem); }
+
+    .announcement h1 {
+        font-size: clamp(1.7rem, 8.35vw, 3rem);
+        line-height: 1.03;
+    }
+
+    .announcement > p span { display: block; }
+
+    .countdown { padding-block: .58rem .71rem; }
+    .countdown__label { letter-spacing: .08em; }
+    .scenery__atmosphere {
+        background: radial-gradient(ellipse 58% 26% at 51% 71%, rgb(27 85 60 / .17), transparent 86%);
+    }
+    .scenery__atmosphere::before { display: none; }
+}
+
+@media (max-width: 365px) and (max-height: 700px) {
+    .landing {
+        --hero-width: min(67vw, calc(var(--screen-height) * .34));
+        --stage-gap: 1.35rem;
+    }
+
+    .landing__center { padding-block: .6rem; }
+    .countdown {
+        --dial-number: 1.95rem;
+        margin-block-start: .78rem;
+        padding-block: .52rem .6rem;
+    }
+}
+
+@media (min-width: 641px) and (max-height: 825px) {
+    .landing {
+        --hero-width: min(45vw, calc(var(--screen-height) * .39), 29rem);
+        grid-template-rows: minmax(0, .7fr) auto minmax(2.75rem, 1fr);
+    }
+    .landing__center { padding-block: .5rem; }
+    .countdown {
+        margin-block-start: 1rem;
+        padding-block: .57rem .64rem;
+    }
+}
+
+@media (min-width: 641px) and (max-height: 580px) {
+    .landing { --stage-gap: .72rem; }
+    .announcement h1 { font-size: clamp(1.625rem, 5.7vh, 2.4rem); }
+    .countdown {
+        --dial-number: 1.85rem;
+        margin-block-start: .65rem;
+        padding-block: .4rem .55rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .scenery__atmosphere { transition: none; }
+    html[data-ambient] .scenery__atmosphere::before { animation: none; }
+}

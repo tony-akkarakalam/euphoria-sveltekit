@@ -1,0 +1,4 @@
+reference tap {"box":{"x":328,"y":770.8125,"width":44,"height":44},"changed":1936,"first":[34,34,26],"last":[6,11,9]}
+reference keyboard {"box":{"x":328,"y":770.8125,"width":44,"height":44},"changed":0,"first":[6,11,9],"last":[6,11,9]}
+svelte tap {"box":{"x":328,"y":770.8125,"width":44,"height":44},"changed":1936,"first":[31,31,24],"last":[6,11,9]}
+svelte keyboard {"box":{"x":328,"y":770.8125,"width":44,"height":44},"changed":0,"first":[6,11,9],"last":[6,11,9]}

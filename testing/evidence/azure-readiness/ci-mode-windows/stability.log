@@ -1,0 +1,15 @@
+
+> euphoria-sveltekit@0.1.0 test:stability
+> node testing/intro-stability.mjs
+
+Chromium 158.0.8127.37 stability verification
+svelte-delayed-boot completed
+svelte-refresh-navigation completed
+svelte-hydration completed
+svelte-guard completed
+svelte-slow-network completed
+svelte-delayed-font completed
+svelte-delayed-landing-font completed
+svelte-delayed-film completed
+svelte-late-poster-raf-fallback completed
+svelte-reduced-motion completed

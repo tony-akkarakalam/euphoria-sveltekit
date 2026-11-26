@@ -1,0 +1,45 @@
+{
+  "name": "euphoria-sveltekit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "imports": { "#lib/*": "./src/lib/*" },
+  "packageManager": "npm@11.19.1",
+  "engines": {
+    "node": "^22.17.0 || ^24.0.0 || ^26.0.0",
+    "npm": ">=10 <12"
+  },
+  "scripts": {
+    "dev": "svelte-kit sync && vite dev",
+    "build": "svelte-kit sync && vite build",
+    "start": "node build",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "test:teaser": "node testing/teaser-parity.mjs",
+    "test:stability": "node testing/intro-stability.mjs",
+    "test:assets": "node testing/asset-paths.mjs",
+    "test:runtime": "node --experimental-strip-types testing/runtime.mjs",
+    "test:devices": "node testing/device-layout.mjs",
+    "test:model": "node --experimental-strip-types --test testing/game-model.mjs",
+    "test:game": "node testing/game-browser.mjs",
+    "test:relay": "node --experimental-strip-types testing/relay-identity.mjs && node --experimental-strip-types testing/relay-ranked.mjs",
+    "db:migrate": "node scripts/db-migrate.mjs",
+    "db:import-legacy": "node --experimental-strip-types scripts/import-legacy.mjs"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-node": "6.0.6",
+    "@sveltejs/kit": "3.4.1",
+    "@sveltejs/vite-plugin-svelte": "^7.0.0",
+    "@types/node": "^22.19.0",
+    "@types/pg": "^8.23.1",
+    "gsap": "3.13.0",
+    "playwright-core": "^1.55.0",
+    "svelte": "^5.57.1",
+    "svelte-check": "^4.3.0",
+    "typescript": "^6.0.0",
+    "vite": "^8.0.12"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "pg": "^8.23.1"
+  }
+}

@@ -1,0 +1,39 @@
+Asset intro-mobile.mp4
+frame:0    pts:0       pts_time:0
+lavfi.signalstats.YAVG=57.7164
+lavfi.signalstats.YMAX=147
+frame:1    pts:1001    pts_time:0.0417083
+lavfi.signalstats.YAVG=55.0234
+lavfi.signalstats.YMAX=145
+frame:2    pts:2002    pts_time:0.0834167
+lavfi.signalstats.YAVG=56.2403
+lavfi.signalstats.YMAX=200
+frame:3    pts:3003    pts_time:0.125125
+lavfi.signalstats.YAVG=167.902
+lavfi.signalstats.YMAX=230
+Asset intro-screen.mp4
+frame:0    pts:0       pts_time:0
+lavfi.signalstats.YAVG=57.8766
+lavfi.signalstats.YMAX=149
+frame:1    pts:1001    pts_time:0.0417083
+lavfi.signalstats.YAVG=55.1544
+lavfi.signalstats.YMAX=145
+frame:2    pts:2002    pts_time:0.0834167
+lavfi.signalstats.YAVG=56.3609
+lavfi.signalstats.YMAX=198
+frame:3    pts:3003    pts_time:0.125125
+lavfi.signalstats.YAVG=168.064
+lavfi.signalstats.YMAX=231
+Asset intro.webm
+frame:0    pts:0       pts_time:0
+lavfi.signalstats.YAVG=57.8747
+lavfi.signalstats.YMAX=149
+frame:1    pts:42      pts_time:0.042
+lavfi.signalstats.YAVG=55.1313
+lavfi.signalstats.YMAX=146
+frame:2    pts:83      pts_time:0.083
+lavfi.signalstats.YAVG=56.3522
+lavfi.signalstats.YMAX=198
+frame:3    pts:125     pts_time:0.125
+lavfi.signalstats.YAVG=168.08
+lavfi.signalstats.YMAX=231

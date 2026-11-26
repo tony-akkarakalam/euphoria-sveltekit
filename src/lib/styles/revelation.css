@@ -1,0 +1,116 @@
+.doomsday[data-view="revelation"] {
+    background: #080c0a;
+}
+
+.doomsday[data-view="revelation"]::before {
+    opacity: 0;
+    transition: opacity .52s ease-out;
+}
+
+.doomsday[data-view="revelation"] .doomsday__shell {
+    inline-size: min(100%, 83rem);
+    gap: clamp(.6rem, 2vh, 1.5rem);
+    padding-block-end: max(1.25rem, env(safe-area-inset-bottom));
+}
+
+.revelation {
+    display: grid;
+    justify-items: center;
+    min-inline-size: 0;
+    padding-block: .4rem clamp(.35rem, 2.4vh, 1.6rem);
+    text-align: center;
+}
+
+.revelation__light {
+    position: fixed;
+    z-index: -1;
+    inset: var(--signal-top, 0px) 0 auto;
+    block-size: var(--signal-height, var(--screen-height));
+    overflow: hidden;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse 31% 34% at 50% 29%, rgb(108 131 121 / .24), transparent 83%),
+        radial-gradient(ellipse 46% 59% at 50% 54%, rgb(27 85 60 / .36), transparent 85%),
+        radial-gradient(ellipse 32% 29% at 50% 79%, rgb(200 222 221 / .08), transparent 91%);
+}
+
+.revelation__light::before {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, transparent 5%, rgb(182 154 114 / .21), transparent 95%) center 13% / min(88%, 68rem) 1px no-repeat,
+        linear-gradient(90deg, transparent 5%, rgb(142 167 160 / .18), transparent 95%) center 89% / min(88%, 68rem) 1px no-repeat;
+    content: "";
+}
+
+.revelation__emblem {
+    inline-size: clamp(9rem, min(25vw, 29vh), 17rem);
+    margin-block-end: clamp(.8rem, 2.9vh, 1.8rem);
+}
+
+.doomsday .revelation__first {
+    margin: 0;
+    max-inline-size: 34ch;
+    color: var(--icy-silver);
+    font: 800 clamp(1.58rem, 3.35vw, 3.65rem)/1.02 var(--display);
+    letter-spacing: .058em;
+    text-wrap: balance;
+}
+
+.revelation__seam {
+    inline-size: clamp(2.25rem, 8vw, 7rem);
+    block-size: 1px;
+    margin-block: clamp(.65rem, 2vh, 1.4rem);
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    opacity: .85;
+}
+
+.revelation__second {
+    max-inline-size: 100%;
+    color: var(--off-white);
+    font: 800 clamp(2.4rem, 6vw, 6rem)/.95 var(--display);
+    letter-spacing: .015em;
+    text-wrap: balance;
+}
+
+.revelation :is(h2, p) span { white-space: nowrap; }
+.revelation__ending { display: block; }
+
+.revelation__actions {
+    display: flex;
+    justify-content: center;
+    margin-block-start: clamp(1rem, 3vh, 1.75rem);
+}
+
+.doomsday .revelation__actions button { padding-inline: .8rem; }
+
+@media (max-width: 640px) {
+    .doomsday[data-view="revelation"] :is(.doomsday__channel, .doomsday__back) {
+        font-size: .7rem;
+        letter-spacing: .08em;
+        white-space: nowrap;
+    }
+
+    .revelation__light {
+        background:
+            radial-gradient(ellipse 57% 33% at 50% 29%, rgb(108 131 121 / .19), transparent 86%),
+            radial-gradient(ellipse 77% 58% at 50% 54%, rgb(27 85 60 / .33), transparent 85%);
+    }
+
+    .doomsday .revelation__first { max-inline-size: 23ch; }
+    .revelation__second { max-inline-size: 17ch; }
+}
+
+@media (min-width: 641px) and (max-height: 850px) {
+    .revelation__emblem { inline-size: clamp(8rem, min(25vw, 25vh), 15rem); }
+}
+
+@media (max-height: 640px) {
+    .revelation__emblem { inline-size: clamp(6.5rem, 20vh, 9rem); }
+    .revelation__seam { margin-block: .58rem; }
+    .revelation__actions { margin-block-start: .65rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .doomsday[data-view="revelation"]::before { transition: none; }
+}

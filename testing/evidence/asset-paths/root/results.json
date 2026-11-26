@@ -1,0 +1,295 @@
+{
+  "comparisons": [
+    {
+      "capture": "gate-320x568.jpg",
+      "changed": 0,
+      "meanChannelError": 0.00001283744131455399
+    },
+    {
+      "capture": "landing-320x568.jpg",
+      "changed": 0.0004786531690140845,
+      "meanChannelError": 0.38843163145539905
+    },
+    {
+      "capture": "gate-320x640.jpg",
+      "changed": 0,
+      "meanChannelError": 0.000011393229166666667
+    },
+    {
+      "capture": "landing-320x640.jpg",
+      "changed": 0,
+      "meanChannelError": 0.04769368489583333
+    },
+    {
+      "capture": "gate-360x640.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-360x640.jpg",
+      "changed": 0,
+      "meanChannelError": 0.048835358796296295
+    },
+    {
+      "capture": "gate-375x667.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-375x667.jpg",
+      "changed": 0,
+      "meanChannelError": 0.04768948858903881
+    },
+    {
+      "capture": "gate-390x844.jpg",
+      "changed": 0,
+      "meanChannelError": 0.000007088751164580549
+    },
+    {
+      "capture": "landing-390x844.jpg",
+      "changed": 0,
+      "meanChannelError": 0.045611050350386845
+    },
+    {
+      "capture": "gate-430x932.jpg",
+      "changed": 0,
+      "meanChannelError": 0.000009981036031540073
+    },
+    {
+      "capture": "landing-430x932.jpg",
+      "changed": 0,
+      "meanChannelError": 0.04538127557640483
+    },
+    {
+      "capture": "gate-568x320.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-568x320.jpg",
+      "changed": 0,
+      "meanChannelError": 0.06212771420187793
+    },
+    {
+      "capture": "gate-768x1024.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-768x1024.jpg",
+      "changed": 0,
+      "meanChannelError": 0.0756564670138889
+    },
+    {
+      "capture": "gate-1366x768.jpg",
+      "changed": 0,
+      "meanChannelError": 0.0000025418903530177324
+    },
+    {
+      "capture": "landing-1366x768.jpg",
+      "changed": 0,
+      "meanChannelError": 0.0861827924190662
+    },
+    {
+      "capture": "gate-1440x900.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-1440x900.jpg",
+      "changed": 0,
+      "meanChannelError": 0.08375077160493827
+    },
+    {
+      "capture": "gate-1920x1080.jpg",
+      "changed": 0,
+      "meanChannelError": 0
+    },
+    {
+      "capture": "landing-1920x1080.jpg",
+      "changed": 0,
+      "meanChannelError": 0.08518470293209876
+    },
+    {
+      "capture": "handoff-emblem-1366x768.jpg",
+      "changed": 0,
+      "meanChannelError": 0.667698991886286
+    },
+    {
+      "capture": "handoff-reflection-1366x768.jpg",
+      "changed": 0,
+      "meanChannelError": 0.0559775093541565
+    },
+    {
+      "capture": "handoff-settling-1366x768.jpg",
+      "changed": 0,
+      "meanChannelError": 0.05151649178461038
+    },
+    {
+      "capture": "handoff-at-rest-1366x768.jpg",
+      "changed": 0,
+      "meanChannelError": 0.069758050166748
+    },
+    {
+      "capture": "doomsday-broadcast-390x844.jpg",
+      "changed": 0,
+      "meanChannelError": 0.12406225948879977
+    },
+    {
+      "capture": "doomsday-receiver-390x844.jpg",
+      "changed": 0,
+      "meanChannelError": 0.0885597682991048
+    },
+    {
+      "capture": "doomsday-terminal-390x844.jpg",
+      "changed": 0,
+      "meanChannelError": 0.04786932393567465
+    },
+    {
+      "capture": "doomsday-revelation-390x844.jpg",
+      "changed": 0,
+      "meanChannelError": 0.036175922550330135
+    }
+  ],
+  "measurements": {
+    "reducedMotionResources": [
+      {
+        "file": "/_app/immutable/entry/start.By0tDLyP.js",
+        "initiator": "other",
+        "transferred": 611,
+        "decoded": 620
+      },
+      {
+        "file": "/_app/immutable/entry/payload.DSmR2FwN.js",
+        "initiator": "other",
+        "transferred": 360,
+        "decoded": 65
+      },
+      {
+        "file": "/_app/immutable/chunks/DUTjbZNf.js",
+        "initiator": "other",
+        "transferred": 1065,
+        "decoded": 1732
+      },
+      {
+        "file": "/_app/immutable/chunks/BZeQIS3-.js",
+        "initiator": "other",
+        "transferred": 895,
+        "decoded": 1545
+      },
+      {
+        "file": "/_app/immutable/chunks/D388VlRZ.js",
+        "initiator": "other",
+        "transferred": 1979,
+        "decoded": 4209
+      },
+      {
+        "file": "/_app/immutable/chunks/B2z3bmL6.js",
+        "initiator": "other",
+        "transferred": 12711,
+        "decoded": 37417
+      },
+      {
+        "file": "/_app/immutable/entry/app.mk0CiHFm.js",
+        "initiator": "other",
+        "transferred": 936,
+        "decoded": 1636
+      },
+      {
+        "file": "/_app/immutable/nodes/0.baicBL2a.js",
+        "initiator": "other",
+        "transferred": 413,
+        "decoded": 146
+      },
+      {
+        "file": "/_app/immutable/chunks/Db3SUZq6.js",
+        "initiator": "other",
+        "transferred": 15918,
+        "decoded": 45260
+      },
+      {
+        "file": "/_app/immutable/chunks/D3pTH4fh.js",
+        "initiator": "other",
+        "transferred": 364,
+        "decoded": 60
+      },
+      {
+        "file": "/_app/immutable/chunks/l-NR-Aay.js",
+        "initiator": "other",
+        "transferred": 1827,
+        "decoded": 3813
+      },
+      {
+        "file": "/_app/immutable/chunks/Dc_MpMF3.js",
+        "initiator": "other",
+        "transferred": 1759,
+        "decoded": 5054
+      },
+      {
+        "file": "/_app/immutable/nodes/2.DnmpITRm.js",
+        "initiator": "other",
+        "transferred": 8684,
+        "decoded": 25969
+      },
+      {
+        "file": "/assets/images/logo-main-reference.png",
+        "initiator": "link",
+        "transferred": 292504,
+        "decoded": 292204
+      },
+      {
+        "file": "/_app/immutable/assets/0.Dy9s6-ZC.css",
+        "initiator": "link",
+        "transferred": 29767,
+        "decoded": 75682
+      },
+      {
+        "file": "/assets/images/grain.png",
+        "initiator": "css",
+        "transferred": 16880,
+        "decoded": 16580
+      },
+      {
+        "file": "/assets/images/background-960.webp",
+        "initiator": "css",
+        "transferred": 26566,
+        "decoded": 26266
+      },
+      {
+        "file": "/_app/immutable/nodes/1.4LHxFjHf.js",
+        "initiator": "script",
+        "transferred": 693,
+        "decoded": 732
+      },
+      {
+        "file": "/assets/images/favicon.png",
+        "initiator": "other",
+        "transferred": 8918,
+        "decoded": 8618
+      }
+    ],
+    "desktopHandoff": {
+      "durationMs": 4260,
+      "comparedAtSeconds": [
+        0.86,
+        1.76,
+        2.25,
+        3.12
+      ]
+    },
+    "mobileVideo": {
+      "encode": "intro-mobile.mp4",
+      "injectedDelayMs": 5200,
+      "rotated": true
+    },
+    "countdown": {
+      "testedTimezone": "America/Los_Angeles",
+      "cutoff": "2027-01-29T04:30:00Z"
+    },
+    "revelation": {
+      "firstLine": 1.16,
+      "secondLine": 2.86,
+      "totalSeconds": 4.83
+    }
+  }
+}

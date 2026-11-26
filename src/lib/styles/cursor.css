@@ -1,0 +1,137 @@
+.metal-cursor {
+    position: fixed;
+    z-index: 10000;
+    inset: 0;
+    pointer-events: none;
+    visibility: hidden;
+}
+.metal-cursor[data-visible] { visibility: visible; }
+
+@media (any-pointer: fine) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+    html[data-metal] body, html[data-metal] body :is(*, button:not(:disabled)) { cursor: none; }
+    html[data-metal] dialog::backdrop { cursor: none; }
+    html[data-metal] input[type="range"]::-webkit-slider-thumb { cursor: none; }
+    html[data-metal] input[type="range"]::-moz-range-thumb { cursor: none; }
+}
+
+.metal-cursor > i {
+    position: absolute;
+    inset: 0 auto auto 0;
+    pointer-events: none;
+    will-change: transform;
+}
+.metal-cursor__tip::before {
+    display: block;
+    inline-size: var(--tip-width, 18px);
+    block-size: var(--tip-height, 24px);
+    background: var(--tip-metal, linear-gradient(125deg, #f0e0bd 5%, var(--gold) 24%, var(--bronze) 52%, #dac39a 71%, var(--bronze) 90%));
+    clip-path: var(--tip-shape, polygon(0 0, 97% 55%, 55% 59%, 70% 89%, 48% 100%, 31% 68%, 6% 91%));
+    transform-origin: top left;
+    transform: translate(var(--tip-x, 0px), var(--tip-y, 0px)) scale(var(--tip-scale, 1));
+    transition: transform .16s ease;
+    content: '';
+}
+.metal-cursor__tip { filter: drop-shadow(1px 2px 2px #080c0a) drop-shadow(0 0 4px #b69a724a); }
+.metal-cursor:is([data-mode="action"], [data-mode="help"]) {
+    --tip-width: 19px;
+    --tip-height: 23px;
+    --tip-x: -6px;
+    --tip-metal: linear-gradient(123deg, var(--off-white), var(--gold) 29%, var(--copper) 55%, var(--gold) 76%, var(--bronze));
+    --tip-shape: polygon(30% 4%, 38% 0, 46% 4%, 52% 11%, 52% 38%, 64% 34%, 72% 38%, 81% 38%, 88% 45%, 95% 47%, 100% 56%, 97% 72%, 83% 92%, 81% 100%, 32% 100%, 28% 84%, 4% 61%, 0 51%, 8% 45%, 18% 47%, 30% 57%);
+}
+
+.metal-cursor[data-mode="text"] {
+    --tip-width: 11px;
+    --tip-height: 20px;
+    --tip-x: -5px;
+    --tip-y: -10px;
+    --tip-metal: linear-gradient(100deg, var(--steel-green), var(--icy-silver) 45%, var(--silver-green));
+    --tip-shape: polygon(0 0, 100% 0, 100% 10%, 59% 10%, 59% 90%, 100% 90%, 100% 100%, 0 100%, 0 90%, 41% 90%, 41% 10%, 0 10%);
+}
+
+.metal-cursor:is([data-mode="grab"], [data-mode="grabbing"]) {
+    --tip-width: 23px;
+    --tip-height: 13px;
+    --tip-x: -11px;
+    --tip-y: -6px;
+    --tip-metal: linear-gradient(140deg, var(--icy-silver), var(--silver-green) 37%, var(--emerald) 65%, var(--silver-green));
+    --tip-shape: polygon(0 50%, 30% 0, 30% 32%, 70% 32%, 70% 0, 100% 50%, 70% 100%, 70% 68%, 30% 68%, 30% 100%);
+}
+
+.metal-cursor[data-mode="grabbing"] {
+    --tip-metal: linear-gradient(140deg, var(--icy-silver), var(--silver-green) 41%, var(--gold) 72%, var(--bronze));
+    --tip-scale: .88;
+}
+
+.metal-cursor[data-mode="disabled"] {
+    --tip-metal: linear-gradient(125deg, var(--silver-green), var(--steel-green) 40%, var(--metallic-steel) 74%);
+}
+
+.metal-cursor[data-mode="wait"] {
+    --tip-width: 14px;
+    --tip-height: 19px;
+    --tip-x: -7px;
+    --tip-y: -9px;
+    --tip-metal: linear-gradient(150deg, var(--icy-silver), var(--silver-green) 31%, var(--emerald) 51%, var(--gold) 73%);
+    --tip-shape: polygon(0 0, 100% 0, 100% 10%, 86% 10%, 81% 33%, 60% 49%, 81% 67%, 86% 90%, 100% 90%, 100% 100%, 0 100%, 0 90%, 14% 90%, 19% 67%, 40% 49%, 19% 33%, 14% 10%, 0 10%);
+}
+
+.metal-cursor:is([data-mode="disabled"], [data-mode="progress"]) .metal-cursor__tip::after {
+    position: absolute;
+    inset: 12px auto auto 11px;
+    inline-size: 10px;
+    block-size: 10px;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    background: var(--obsidian);
+    content: '';
+}
+
+.metal-cursor[data-mode="disabled"] .metal-cursor__tip::after {
+    background: linear-gradient(135deg, var(--obsidian) 43%, var(--gold) 44% 56%, var(--obsidian) 57%);
+}
+
+.metal-cursor[data-mode="progress"] .metal-cursor__tip::after {
+    border-color: var(--emerald);
+    border-block-start-color: var(--icy-silver);
+    animation: metal-progress .85s linear infinite;
+}
+
+.metal-cursor[data-mode="help"] .metal-cursor__tip::after {
+    position: absolute;
+    inset: 12px auto auto 10px;
+    inline-size: 12px;
+    block-size: 12px;
+    border: 1px solid var(--silver-green);
+    border-radius: 50%;
+    background: var(--forest);
+    color: var(--icy-silver);
+    font: 700 8px/10px var(--mono);
+    text-align: center;
+    content: '?';
+}
+
+.metal-cursor[data-press] .metal-cursor__tip::before { --tip-scale: .83; }
+@keyframes metal-progress { to { rotate: 1turn; } }
+.metal-cursor__mote {
+    inline-size: 3px;
+    block-size: 3px;
+    border-radius: 50%;
+    background: #dfc49b;
+    box-shadow: 0 0 5px #b69a72;
+}
+.metal-cursor__ring::before {
+    display: block;
+    inline-size: 25px;
+    block-size: 25px;
+    margin: -12px;
+    border: 1px solid #b69a72;
+    border-radius: 50%;
+    opacity: 0;
+    content: '';
+}
+.metal-cursor[data-press] .metal-cursor__ring::before { animation: metal-press .32s ease-out; }
+@keyframes metal-press {
+    from { transform: scale(.25); opacity: .75; }
+    to { transform: scale(1.2); opacity: 0; }
+}

@@ -1,0 +1,390 @@
+/* Entrance lighting and geometry for the single hero emblem. */
+/* Only the five RAJAGIRI glyphs are embedded with the gate CSS.
+   Derived from the local Anton Regular asset under assets/fonts/anton/LICENSE. */
+@font-face {
+    font-family: "Anton";
+    src: url("./anton-watermark.woff2?inline") format("woff2");
+    font-style: normal;
+    font-weight: 400;
+    font-display: block;
+}
+
+html.intro-pending { overflow: hidden; }
+html:has(.intro[open]) { overflow: hidden; }
+
+html.intro-pending .landing,
+.intro[data-stage="gate"] ~ .landing,
+.intro[data-stage="video"]:not([data-replay]) ~ .landing {
+    visibility: hidden;
+}
+
+.intro {
+    --gutter: clamp(1.25rem, 4.2vw, 5rem);
+    --touch-target: 44px;
+    --hud-size: .8125rem;
+    --duration-ui: 220ms;
+    --ease-out: cubic-bezier(.22, 1, .36, 1);
+    --gate-size: min(76vw, calc(var(--screen-height) * .61), clamp(33rem, 32vw, 44rem));
+    display: none;
+    position: fixed;
+    inset: 0;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: var(--screen-height);
+    max-block-size: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    isolation: isolate;
+    background: transparent;
+    color: var(--off-white);
+    font: clamp(1.0625rem, 1rem + .2vw, 1.125rem)/1.6 var(--body);
+}
+
+.intro[open], .intro-pending .intro {
+    display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+}
+
+.intro::backdrop { background: transparent; }
+.intro:is([data-stage="video"], [data-stage="reveal"]) {
+    -webkit-user-select: none;
+    user-select: none;
+}
+.intro[data-inline-modal] { z-index: 10; }
+.intro[data-inline-modal][data-entering] .intro__gate { pointer-events: none; }
+
+.intro__scene,
+.intro__plate,
+.intro__media,
+.intro__shade {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.intro__scene { z-index: -1; }
+
+.intro__plate {
+    background:
+        radial-gradient(ellipse 43% 54% at 48% 47%, #26363085, transparent 85%),
+        radial-gradient(ellipse 61% 70% at 33% 27%, #1b553c55, transparent 76%),
+        radial-gradient(ellipse 55% 43% at 80% 75%, #80583b2b, transparent 78%),
+        linear-gradient(154deg, #101a15, transparent 60%),
+        var(--obsidian);
+}
+
+.intro__gate {
+    grid-area: 1 / 1;
+    position: relative;
+    display: grid;
+    align-content: center;
+    align-content: safe center;
+    justify-items: center;
+    min-inline-size: 0;
+    padding: 1.75rem var(--gutter) 3.75rem;
+    padding-block: max(1.75rem, env(safe-area-inset-top)) max(3.75rem, env(safe-area-inset-bottom));
+    padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.intro__edition {
+    margin-block-end: clamp(.95rem, 2.5vh, 1.65rem);
+    color: var(--gold);
+    font: 500 var(--hud-size)/1.45 var(--mono);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: .19em;
+    text-transform: uppercase;
+}
+
+.intro__entry {
+    position: relative;
+    isolation: isolate;
+    inline-size: var(--gate-size);
+    max-inline-size: 100%;
+}
+
+.intro__enter {
+    position: relative;
+    isolation: isolate;
+    display: block;
+    inline-size: 100%;
+    min-block-size: var(--touch-target);
+    padding: 0;
+    border: 0;
+    border-radius: .8rem;
+    background: transparent;
+}
+
+.intro__host {
+    position: absolute;
+    z-index: -1;
+    top: 44%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--steel-green);
+    font: 400 min(
+        calc((100vw - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)) * .27),
+        calc(var(--screen-height) * .64)
+    )/.9 "Anton", var(--display);
+    letter-spacing: .018em;
+    white-space: nowrap;
+    opacity: .09;
+    pointer-events: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.intro__medallion {
+    position: relative;
+    display: block;
+    transition: transform var(--duration-ui) var(--ease-out);
+}
+
+.intro__enter::before {
+    position: absolute;
+    z-index: -1;
+    inset: -14% max(-5.5rem, -10vw) 2%;
+    background:
+        radial-gradient(ellipse 42% 29% at 41% 39%, #8ea7a02c, transparent 89%),
+        radial-gradient(ellipse 54% 56% at 49% 54%, #1b553c7a, transparent 82%),
+        radial-gradient(ellipse 30% 32% at 68% 64%, #b69a722d, transparent 88%);
+    opacity: .66;
+    transition: opacity .55s var(--ease-out);
+    pointer-events: none;
+    content: "";
+}
+
+.intro__enter:is(:focus-visible, :active)::before { opacity: 1; }
+.intro__enter:active::before { opacity: .72; }
+.intro__enter:active .intro__medallion { transform: scale(.988); }
+
+.intro__sheen { display: none; }
+
+@supports (mask-image: url("")) {
+    .intro__sheen {
+        display: block;
+        overflow: hidden;
+    }
+
+    .intro__sheen::before, .intro__sheen::after {
+        position: absolute;
+        inset: -12% 0;
+        rotate: 17deg;
+        background: linear-gradient(90deg, transparent 32%, #8ea7a015 44%,
+            #c8dedd66 49%, #f1f3f14d 51%, #b69a7226 56%, transparent 67%);
+        opacity: 0;
+        transform: translateX(-72%);
+        content: "";
+    }
+}
+
+@media (hover: hover) {
+    .intro__enter:hover::before { opacity: 1; }
+    .intro__enter:not(:active):hover .intro__medallion { transform: translateY(-2px); }
+    .intro__enter:active::before { opacity: .72; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    /* Keep the same animation when the visible SSR gate becomes an open dialog. */
+    :is(.intro-pending .intro, .intro[data-stage="gate"]) .intro__medallion img { animation: gate-exposure .85s var(--ease-out) both; }
+    :is(.intro-pending .intro, .intro[data-stage="gate"]) .intro__sheen::before { animation: gate-silver-pass 1.72s .38s var(--ease-out) both; }
+    .intro[data-stage="gate"] .intro__enter:focus-visible .intro__sheen::before { visibility: hidden; }
+    .intro[data-stage="gate"] .intro__enter:focus-visible .intro__sheen::after { animation: gate-silver-pass .9s var(--ease-out) both; }
+
+    @media (hover: hover) {
+        .intro[data-stage="gate"] .intro__enter:hover .intro__sheen::before { visibility: hidden; }
+        .intro[data-stage="gate"] .intro__enter:hover .intro__sheen::after { animation: gate-silver-pass .9s var(--ease-out) both; }
+    }
+}
+
+@keyframes gate-exposure {
+    from { opacity: .54; }
+    to { opacity: 1; }
+}
+
+@keyframes gate-silver-pass {
+    0% { opacity: 0; transform: translateX(-72%); }
+    27% { opacity: .68; }
+    62% { opacity: .36; }
+    100% { opacity: 0; transform: translateX(72%); }
+}
+
+.intro__cue {
+    display: block;
+    margin-block-start: clamp(.95rem, 2.5vh, 1.65rem);
+    color: var(--icy-silver);
+    font: 500 .72rem/1.4 var(--mono);
+    letter-spacing: .19em;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.intro__cue::after {
+    display: block;
+    inline-size: 1.65rem;
+    block-size: 1px;
+    margin: .6rem auto 0;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    content: "";
+}
+
+.intro button:focus-visible { outline-offset: 4px; }
+
+.intro__skip {
+    position: absolute;
+    z-index: 2;
+    display: inline-flex;
+    inset-inline-start: max(var(--gutter), env(safe-area-inset-left));
+    inset-block-end: max(.85rem, env(safe-area-inset-bottom));
+    min-block-size: var(--touch-target);
+    padding: .4rem 0;
+    border: 0;
+    background: transparent;
+    color: var(--icy-silver);
+    font: 600 .72rem/1.4 var(--mono);
+    text-transform: uppercase;
+    letter-spacing: .16em;
+}
+
+.intro__skip > span {
+    opacity: .82;
+    transition: opacity var(--duration-ui) var(--ease-out);
+}
+
+.intro__skip:is(:hover, :focus-visible) > span { opacity: 1; }
+
+.intro__media {
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.intro__media::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 46%, rgb(8 12 10 / .64));
+    content: "";
+}
+
+.intro__poster, .intro__video, .intro__ambient {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+}
+
+.intro__poster { z-index: -1; opacity: 0; transition: opacity .26s var(--ease-out); }
+.intro__poster[data-ready] { opacity: 1; }
+.intro__video { opacity: 0; }
+.intro__media[data-playing] .intro__video { opacity: 1; }
+.intro__ambient { display: none; }
+.intro__shade { z-index: 1; background: var(--obsidian); opacity: 0; }
+
+.intro[data-stage="video"][data-entering] .intro__gate { animation: depart .48s cubic-bezier(.55, 0, .65, 1) both; }
+.intro[data-stage="video"] .intro__media { animation: screen-in .79s cubic-bezier(.3, .13, .25, 1) both; }
+.intro[data-replay][data-stage="video"] .intro__scene { animation: screen-in .55s ease both; }
+
+@keyframes depart {
+    to { opacity: 0; transform: translateY(-7px); }
+}
+
+@keyframes screen-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.intro[data-stage="reveal"] ~ .landing :is(
+    .scenery__art, .scenery__drift, .brand__emblem, .brand__year,
+    .landing__frame, .landing__game, .announcement > *
+) { opacity: 0; }
+
+/* The reveal timeline owns Replay opacity until the hover transition resumes. */
+.intro[data-stage="reveal"] ~ .landing .landing__replay { transition: none; }
+.intro[data-stage="reveal"] ~ .landing .brand { transform-origin: 50% 30%; }
+
+.intro[data-handoff="poster"] .intro__shade {
+    background: linear-gradient(112deg, var(--obsidian), #101a15db 65%, var(--obsidian));
+}
+
+.intro[data-stage="reveal"] ~ .landing .scenery__key {
+    background:
+        radial-gradient(ellipse 30% 9% at 48% 37%, rgb(200 222 221 / .35), transparent 90%),
+        radial-gradient(ellipse 53% 34% at 49% 48%, rgb(27 85 60 / .37), transparent 80%);
+}
+
+.intro[data-stage="reveal"] ~ .landing .brand__glint {
+    /* Keep the moving reflection inside the mask's transparent border at fractional scales. */
+    clip-path: inset(1px);
+}
+
+.intro[data-stage="reveal"] ~ .landing .brand__emblem .brand__glint > span {
+    inset-block: -5%;
+    inline-size: 60%;
+    rotate: none;
+    background: linear-gradient(111deg, transparent 17%, rgb(200 222 221 / .31) 51%,
+        rgb(182 154 114 / .12) 57%, transparent 76%);
+    /* Feather the travelling plate where its angled highlight meets its rectangular bounds. */
+    mask-image:
+        linear-gradient(90deg, transparent 2%, #000 13% 87%, transparent 98%),
+        linear-gradient(transparent 8%, #000 24% 76%, transparent 92%);
+    mask-composite: intersect;
+}
+
+@media (max-width: 899px) and (orientation: portrait) {
+    .intro__ambient {
+        display: block;
+        transform: scale(1.19);
+        filter: blur(20px) saturate(.65) brightness(.44);
+        opacity: 0;
+    }
+
+    .intro__ambient[data-ready] { opacity: 1; }
+
+    .intro__video {
+        inset: 50% 0 auto;
+        block-size: min(66dvh, 94vw);
+        transform: translateY(-50%);
+        object-position: 50% 48%;
+        mask-image: linear-gradient(transparent, #000 18% 82%, transparent);
+    }
+
+    .intro__media::before {
+        position: absolute;
+        inset: 0;
+        background: rgb(8 12 10 / .58);
+        content: "";
+    }
+}
+
+@media (max-width: 599px) {
+    .intro__edition { font-size: .69rem; }
+    .intro .texture::before { opacity: .025; }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+    .intro__gate { padding-block: max(.9rem, env(safe-area-inset-top)) max(2.75rem, env(safe-area-inset-bottom)); }
+    .intro__edition, .intro__cue { margin-block: .55rem; }
+    .intro__cue::after { margin-block-start: .35rem; }
+}
+
+@media (max-height: 360px) {
+    .intro { --gate-size: min(74vw, calc((var(--screen-height) - 9rem) * .94)); }
+    .intro__gate {
+        margin-block-end: calc(max(.85rem, env(safe-area-inset-bottom)) + var(--touch-target));
+        padding-block: max(.75rem, env(safe-area-inset-top)) .75rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .intro { --duration-ui: 0ms; }
+    .intro__enter::before { transition: none; }
+    .intro__poster { transition: none; }
+    .intro__enter:is(:hover, :active) .intro__medallion { transform: none; }
+    .intro[data-entering] .intro__gate,
+    .intro[data-stage="video"] .intro__media,
+    .intro[data-replay][data-stage="video"] .intro__scene { animation: none; }
+}
