@@ -75,6 +75,9 @@ html.intro-pending .landing,
         var(--obsidian);
 }
 
+/* Keep the plate's grain below the playing film. */
+.intro__plate:has(+ .intro__media[data-playing]) { isolation: isolate; }
+
 .intro__gate {
     grid-area: 1 / 1;
     position: relative;
@@ -269,6 +272,10 @@ html.intro-pending .landing,
     content: "";
 }
 
+.intro__media[data-playing]::after {
+    background: linear-gradient(transparent 58%, color-mix(in srgb, var(--obsidian) 63%, transparent));
+}
+
 .intro__poster, .intro__video, .intro__ambient {
     position: absolute;
     inset: 0;
@@ -280,7 +287,10 @@ html.intro-pending .landing,
 .intro__poster { z-index: -1; opacity: 0; transition: opacity .26s var(--ease-out); }
 .intro__poster[data-ready] { opacity: 1; }
 .intro__video { opacity: 0; }
-.intro__media[data-playing] .intro__video { opacity: 1; }
+.intro__media[data-playing] .intro__video {
+    filter: saturate(.42) brightness(.86);
+    opacity: 1;
+}
 .intro__ambient { display: none; }
 .intro__shade { z-index: 1; background: var(--obsidian); opacity: 0; }
 
@@ -338,7 +348,7 @@ html.intro-pending .landing,
     .intro__ambient {
         display: block;
         transform: scale(1.19);
-        filter: blur(20px) saturate(.65) brightness(.44);
+        filter: blur(18px) saturate(.48) brightness(.66);
         opacity: 0;
     }
 
