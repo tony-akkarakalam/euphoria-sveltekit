@@ -1,0 +1,104 @@
+name: Deploy to Azure Container Apps
+
+# Builds the production image, applies database migrations and rolls the
+# Azure Container App onto the new image. Runs on pushes to azure-deploy.
+#
+# Repository settings used (Settings -> Secrets and variables -> Actions):
+#   Secret   DATABASE_URL           Neon/PostgreSQL URL ending in ?sslmode=verify-full (optional;
+#                                   migrations are skipped when it is not set)
+#   Variable AZURE_CLIENT_ID        \
+#   Variable AZURE_TENANT_ID         } Azure login via OpenID Connect (no stored Azure password);
+#   Variable AZURE_SUBSCRIPTION_ID  /  the deploy job is skipped until these are set
+#   Variable AZURE_RESOURCE_GROUP   e.g. RLabZ-Brand
+#   Variable AZURE_CONTAINER_APP    e.g. euphoria
+
+on:
+  push:
+    branches: [azure-deploy]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: azure-container-app
+  cancel-in-progress: false
+
+env:
+  IMAGE: ghcr.io/${{ github.repository_owner }}/euphoria-sveltekit
+
+jobs:
+  image:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      packages: write
+    outputs:
+      tag: ${{ steps.tag.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: tag
+        run: echo "tag=sha-${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: true
+          tags: |
+            ${{ env.IMAGE }}:${{ steps.tag.outputs.tag }}
+            ${{ env.IMAGE }}:latest
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  migrate:
+    needs: image
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Apply database migrations
+        run: |
+          if [ -z "$DATABASE_URL" ]; then
+            echo "::notice::DATABASE_URL secret not set; skipping migrations."
+            exit 0
+          fi
+          npm ci --omit=dev --no-audit --no-fund
+          npm run db:migrate -- --apply
+
+  deploy:
+    needs: [image, migrate]
+    if: vars.AZURE_CLIENT_ID != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Roll the container app onto the new image
+        run: |
+          az containerapp update \
+            --resource-group "${{ vars.AZURE_RESOURCE_GROUP }}" \
+            --name "${{ vars.AZURE_CONTAINER_APP }}" \
+            --image "${{ env.IMAGE }}:${{ needs.image.outputs.tag }}" \
+            --query properties.latestRevisionName -o tsv
